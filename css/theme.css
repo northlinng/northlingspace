@@ -30,7 +30,7 @@ h1,h2,h3,.brand,.footbrand,.home-wordmark,.home-welcome{font-family:var(--displa
 h1{font-weight:700;letter-spacing:-.03em}
 h2{font-weight:600;letter-spacing:-.03em;font-size:clamp(1.4rem,2.8vw,2.1rem)}
 h3{font-weight:600;letter-spacing:-.02em;font-size:18px}
-.eyebrow,.tag,.status,.stat span,.score span,.track .n,.track .yr,.concert-kicker,.bside-label,.album-year,.footer .mono{font-family:var(--body)}
+.eyebrow,.tag,.status,.stat span,.score span,.track .n,.concert-kicker,.bside-label,.album-year,.footer .mono{font-family:var(--body)}
 .lead{font-weight:500}
 
 /* ——— небо, пузыри, блёстки ——— */
@@ -97,7 +97,7 @@ html[data-theme] .frame{border:7px solid #fff;border-radius:18px;background:#fff
 
 /* ——— стекло для карточек внутри окон ——— */
 html[data-theme] .card,html[data-theme] .track,html[data-theme] .concert-card,html[data-theme] .bside-card,
-html[data-theme] .stat,html[data-theme] .score,html[data-theme] .ghost-card,html[data-theme] .deepcut-list span,html[data-theme] .toast,html[data-theme] .float-chip{
+html[data-theme] .stat,html[data-theme] .score,html[data-theme] .deepcut-list span,html[data-theme] .toast{
   background:linear-gradient(180deg,var(--g-top) 0,var(--g-mid) 49%,var(--g-low) 50%,var(--g-end) 100%);
   border:1px solid var(--line2);border-radius:14px;
   box-shadow:0 8px 24px var(--shadow),inset 0 1px 0 rgba(255,255,255,.85),inset 0 0 0 1px rgba(255,255,255,.25)}
@@ -109,13 +109,12 @@ html[data-theme] .marquee{margin:6px 0;border:0;border-radius:0;-webkit-backdrop
 .marquee-group span{font:800 12px var(--body)}
 .marquee-group span:after{font-size:13px}
 .oasis-page .marquee,.oasis-page .marquee-group span{color:var(--soft)}
-html[data-theme] .float-chip{font-family:var(--body);font-weight:800;color:var(--text)}
 
 /* глянцевые орбы-иконки */
 .ico{border-radius:50%;border:1px solid rgba(255,255,255,.9);color:#fff;
   background:radial-gradient(circle at 50% 6%,rgba(255,255,255,.95) 0,rgba(255,255,255,.18) 46%,transparent 47%),linear-gradient(180deg,#b196ff,#5a33d8 58%,#9a78ff);
   box-shadow:0 4px 12px rgba(50,15,150,.5),inset 0 -6px 10px rgba(30,0,120,.38);text-shadow:0 1px 2px rgba(30,0,100,.6)}
-.bento .b-oasis .ico,.app-oasis .ico{background:radial-gradient(circle at 50% 6%,rgba(255,255,255,.95) 0,rgba(255,255,255,.18) 46%,transparent 47%),linear-gradient(180deg,#ff9aa6,#c4243e 58%,#f27885)}
+.app-oasis .ico{background:radial-gradient(circle at 50% 6%,rgba(255,255,255,.95) 0,rgba(255,255,255,.18) 46%,transparent 47%),linear-gradient(180deg,#ff9aa6,#c4243e 58%,#f27885)}
 .app-web .ico{background:radial-gradient(circle at 50% 6%,rgba(255,255,255,.95) 0,rgba(255,255,255,.18) 46%,transparent 47%),linear-gradient(180deg,#8ff0a8,#17a64c 58%,#63dc88)}
 .contact-discord .ico,.contact-telegram .ico,.contact-email .ico,.contact-channel .ico{color:#fff;border-color:rgba(255,255,255,.9)}
 .contact-discord .ico{background:radial-gradient(circle at 50% 6%,rgba(255,255,255,.95) 0,rgba(255,255,255,.18) 46%,transparent 47%),linear-gradient(180deg,#9aa4ff,#4a55dc 58%,#7e8af6)}
@@ -141,7 +140,6 @@ html[data-theme] .home-reroll{opacity:1;min-height:36px;margin-top:14px;padding:
   background:linear-gradient(180deg,rgba(255,255,255,.8),rgba(255,255,255,.2) 50%,rgba(255,255,255,.4))}
 html[data-theme="dark"] .home-reroll{background:linear-gradient(180deg,rgba(255,255,255,.34),rgba(255,255,255,.08) 50%,rgba(255,255,255,.18))}
 html[data-theme] .home-reroll:hover{transform:translateY(-1px)}
-.again{color:var(--soft);font-family:var(--body)}
 
 /* ——— ГЛАВНАЯ: рабочий стол ——— */
 .desk{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:30px 26px;width:min(1180px,calc(100% - 40px));margin:34px auto 20px;align-items:start}
@@ -209,7 +207,6 @@ html[data-theme] .webdev-page .project:before{display:none}
 html[data-theme] .webdev-page .project h3{color:var(--text);font-family:var(--display);text-shadow:var(--ts)}
 html[data-theme] .webdev-page .pill{background:linear-gradient(180deg,rgba(255,255,255,.4) 0,rgba(255,255,255,.1) 48%,rgba(0,40,15,.3) 50%,rgba(20,140,70,.45) 100%),rgba(8,90,45,.75)}
 html[data-theme] .webdev-page .theme-toggle,html[data-theme] .webdev-page .nav-toggle{background:radial-gradient(circle at 50% 5%,rgba(255,255,255,.9) 0,rgba(255,255,255,.15) 48%,transparent 49%),linear-gradient(180deg,#7be89f,#17a64c);color:#fff;border-color:#fff}
-html[data-theme] .webdev-page .ghost-card{color:var(--soft)}
 html[data-theme="light"] .webdev-page{--text:#0b3a1c;--muted:#3f7a52;--soft:#1a5a30;--accent:#0f8a3c}
 html[data-theme] .oasis-page{--accent:#e0485a}
 html[data-theme="dark"] .oasis-page{--accent:#ffb0b8}

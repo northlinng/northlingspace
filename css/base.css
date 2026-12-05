@@ -49,7 +49,6 @@ h1.long{font-size:clamp(1.7rem,3.8vw,2.9rem);line-height:1.15}
 h2{font:600 clamp(1.6rem,3.4vw,2.6rem)/1.1 var(--display);margin:10px 0 0;text-wrap:balance}
 h3{font:600 20px/1.25 var(--display);margin:0 0 8px}
 .grad{background:linear-gradient(100deg,#fff 0%,var(--accent) 48%,var(--accent2) 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
-.accent{color:var(--accent)}
 .lead{color:var(--soft);max-width:540px}
 .muted{color:var(--muted)}.small{font-size:13px}
 .eyebrow{display:inline-flex;align-items:center;gap:10px;font:500 11px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
@@ -81,10 +80,6 @@ h3{font:600 20px/1.25 var(--display);margin:0 0 8px}
 .frame img{width:100%;height:100%;object-fit:cover;object-position:62% 25%}
 .js [data-site-image]{visibility:hidden}
 .frame:after{content:"";position:absolute;inset:0}
-.float-chip{position:absolute;display:inline-flex;align-items:center;gap:8px;padding:9px 15px;border:1px solid var(--line2);border-radius:999px;font:500 12px var(--mono);background:rgba(14,16,28,.62);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);box-shadow:0 12px 30px rgba(0,0,0,.4);animation:bob 6s ease-in-out infinite}
-.float-chip .i{color:var(--accent);font-size:14px}
-.float-chip.a{left:-8%;bottom:20%}
-.float-chip.b{right:-6%;top:14%;animation-delay:-3s}
 @keyframes bob{0%,100%{translate:0 0}50%{translate:0 -10px}}
 
 /* ——— бегущая строка ——— */
@@ -110,18 +105,6 @@ h3{font:600 20px/1.25 var(--display);margin:0 0 8px}
 .card:hover .go{transform:translate(3px,-3px);color:var(--accent)}
 
 /* бенто на главной */
-.bento{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(2,minmax(230px,auto));gap:16px}
-.bento .b-arts{grid-row:span 2;grid-column:span 2;display:flex;flex-direction:column;justify-content:flex-end;padding:34px;min-height:480px;border-color:var(--line2)}
-.bento .b-arts img{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;object-position:50% 30%;transition:transform 1s var(--ease)}
-.bento .b-arts:hover img{transform:scale(1.05)}
-.bento .b-arts:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,rgba(9,10,18,.96) 8%,rgba(9,10,18,.55) 48%,rgba(60,50,130,.3))}
-.bento .b-arts h3{font-size:clamp(1.6rem,3vw,2.3rem)}
-.bento .b-arts p{max-width:420px;color:var(--soft)}
-.bento .b-oasis:before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(circle at 100% 0%,rgba(228,93,104,.26),transparent 55%),radial-gradient(circle at 0% 100%,rgba(46,92,168,.30),transparent 55%)}
-.bento .b-oasis .ico{color:#ef6674}
-.bento .b-web:before{content:"";position:absolute;inset:0;z-index:-1}
-.bento .card{display:flex;flex-direction:column;justify-content:flex-end}
-.bento .card .ico{margin-bottom:auto}
 
 /* персонажи */
 .chars{display:grid;grid-template-columns:1fr 1fr;gap:16px}
@@ -171,7 +154,6 @@ h3{font:600 20px/1.25 var(--display);margin:0 0 8px}
 .track:hover{transform:translateX(8px);border-color:color-mix(in srgb,var(--accent) 50%,transparent);background:linear-gradient(160deg,rgba(255,255,255,.08),rgba(255,255,255,.03))}
 .track .n{font:500 13px var(--mono);color:var(--muted)}
 .track h3{margin:0;font:600 clamp(16px,2.2vw,21px)/1.3 var(--display);letter-spacing:-.03em}
-.track .yr{font:500 13px var(--mono);color:var(--accent)}
 .song .num{display:block;margin-bottom:34px;font:600 44px/1 var(--display);letter-spacing:-.05em}
 
 /* ——— проекты ——— */
@@ -180,10 +162,8 @@ h3{font:600 20px/1.25 var(--display);margin:0 0 8px}
 .status{align-items:center;font:500 11px var(--mono);letter-spacing:.08em;text-transform:uppercase}
 .status:before{content:"";width:7px;height:7px;border-radius:50%;animation:ping 2.4s infinite}
 .project .tags{margin-top:16px}
-.ghost-card{display:grid;place-items:center;min-height:130px;margin-top:16px;border:1px dashed var(--line2);border-radius:var(--r);color:var(--muted);font:500 12px var(--mono);letter-spacing:.1em;text-transform:uppercase;text-align:center;padding:20px}
 
 /* ——— контакты ——— */
-.contact-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
 .contact{padding:24px;font:inherit;color:inherit;text-align:left;width:100%;cursor:pointer;background:linear-gradient(160deg,rgba(255,255,255,.065),rgba(255,255,255,.02))}
 .contact .ico{width:44px;height:44px;margin-bottom:26px;font-size:20px;border-radius:14px}
 .contact strong{display:block;font:600 15px var(--display);letter-spacing:-.03em;margin-bottom:3px}
@@ -208,12 +188,8 @@ h3{font:600 20px/1.25 var(--display);margin:0 0 8px}
 @media(max-width:900px){
   .hero-grid{grid-template-columns:1fr}
   .hero-visual{width:min(78%,360px)}
-  .float-chip.a{left:-4%}.float-chip.b{right:-4%}
-  .bento{grid-template-columns:1fr 1fr}
-  .bento .b-arts{grid-column:span 2;grid-row:auto;min-height:420px}
   .chars{grid-template-columns:1fr}
   .cards{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .contact-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
   .section-head p{margin-top:14px}
 }
 @media(max-width:760px){
@@ -225,9 +201,6 @@ h3{font:600 20px/1.25 var(--display);margin:0 0 8px}
   nav.open{display:flex;animation:fade .25s}
   nav a{font:600 clamp(24px,8vw,34px) var(--display);letter-spacing:-.04em;padding:16px 8px;border-radius:0;border-bottom:1px solid var(--line);color:var(--text);background:none!important}
   nav a[aria-current=page]{color:var(--accent)}
-  .bento{grid-template-columns:1fr}
-  .bento .b-arts{grid-column:auto;min-height:400px;padding:26px}
-  .bento .card{min-height:220px}
   .gallery{grid-template-columns:1fr 1fr;gap:10px}
 
   .project{grid-template-columns:1fr}.project .btn{width:100%}
@@ -236,11 +209,9 @@ h3{font:600 20px/1.25 var(--display);margin:0 0 8px}
   .track:hover{transform:none}
   .footrow{flex-direction:column}.footer .right{text-align:left}
   #board{gap:4px}.tile{border-radius:9px}
-  .float-chip{font-size:11px;padding:7px 12px}
 }
 @media(max-width:560px){
-  .cards{grid-template-columns:1fr}
-  .contact-grid{gap:10px}.contact{padding:18px}.contact .hint{top:18px;right:16px}
+  .cards{grid-template-columns:1fr}.contact{padding:18px}.contact .hint{top:18px;right:16px}
   .stats{flex-wrap:wrap}
   .card{padding:24px}
 }
@@ -250,8 +221,6 @@ h3{font:600 20px/1.25 var(--display);margin:0 0 8px}
 }
 
 /* ——— мелочи ——— */
-.again{margin-top:22px;padding:6px 0;border:0;background:none;font:500 12px var(--mono);letter-spacing:.06em;cursor:pointer;transition:color .25s}
-.again:hover{color:var(--accent)}
 .tile svg{fill:currentColor}
 .tile.sel svg{fill-opacity:.3}
 .song h3{font-size:18px}
@@ -278,14 +247,8 @@ html{overflow-x:hidden}
 .theme-toggle{position:relative;z-index:3;display:grid;place-items:center;flex:none;width:42px;height:42px;padding:0;border:1px solid var(--line2);border-radius:50%;background:rgba(255,255,255,.06);color:var(--text);font:600 22px/1 var(--body);cursor:pointer}
 .theme-toggle:hover{transform:rotate(-12deg);background:rgba(255,255,255,.13);border-color:var(--accent)}
 .theme-toggle:active{transform:scale(.94)}
-
-.home-hero{display:flex;align-items:center;min-height:min(660px,calc(100svh - 86px));padding:clamp(54px,9vw,118px) 0}
-.home-center{width:min(100%,960px);margin:auto;text-align:center}
 .home-wordmark{margin:0 0 24px;font:700 clamp(4.2rem,14vw,9.5rem)/.92 var(--display);letter-spacing:-.105em;overflow-wrap:anywhere}
 .home-welcome{font:600 clamp(1.25rem,3.3vw,2.2rem)/1.25 var(--display);letter-spacing:-.045em}
-
-.home-center .lead{max-width:660px;margin:0 auto}
-.home-center .again{margin-top:26px}
 
 /* Персонажи: закрытые по умолчанию раскрывающиеся карточки. */
 .char{display:block;padding:0}
@@ -342,7 +305,6 @@ html[data-theme="light"] nav a:hover,html[data-theme="light"] nav a:focus-visibl
 html[data-theme="light"] .theme-toggle{background:rgba(255,255,255,.78);border-color:var(--line2);color:var(--text)}
 html[data-theme="light"] .nav-toggle{background:rgba(255,255,255,.82);color:var(--text)}
 html[data-theme="light"] .btn{background:rgba(255,255,255,.78);color:var(--text);border-color:var(--line2)}
-html[data-theme="light"] .float-chip{background:rgba(255,255,255,.82);color:var(--text);box-shadow:0 12px 30px rgba(44,37,79,.12)}
 html[data-theme="light"] .card{background:linear-gradient(160deg,rgba(255,255,255,.96),rgba(255,255,255,.72));box-shadow:0 12px 34px rgba(42,35,72,.045)}
 html[data-theme="light"] .stat{background:rgba(35,30,64,.035)}
 html[data-theme="light"] .track{background:linear-gradient(160deg,rgba(255,255,255,.92),rgba(255,255,255,.65))}
@@ -364,7 +326,6 @@ html[data-theme="light"] .oasis-page .bside-card{background:linear-gradient(145d
 @media(max-width:760px){
   .theme-toggle{width:40px;height:40px;margin-left:auto;margin-right:8px}
   .nav-toggle{flex:none}
-  .home-hero{min-height:56svh;padding:62px 0 68px}
 
   .character-summary{padding:22px 20px}
   .char-content{padding:0 20px 24px}
@@ -488,7 +449,6 @@ html[data-theme="light"] .grad{background-image:linear-gradient(100deg,#302b42 0
 .webdev-page .tag{border-color:rgba(114,255,145,.2);background:rgba(38,202,88,.07)}
 .webdev-page .btn.primary{color:#031008;border-color:rgba(164,255,185,.6);background:linear-gradient(135deg,#a4ffb6,#37e878 60%,#11ae4d);box-shadow:0 8px 30px rgba(37,213,91,.22),inset 0 1px 0 rgba(255,255,255,.55)}
 .webdev-page .btn.primary:hover{box-shadow:0 12px 42px rgba(37,213,91,.34),inset 0 1px 0 rgba(255,255,255,.62)}
-.webdev-page .ghost-card{border-color:rgba(114,255,145,.3);color:#81b991;background:rgba(15,78,35,.09)}
 .webdev-page .footer{border-color:rgba(89,255,131,.14)}
 .webdev-page .footbrand{color:#dfffe6}
 .webdev-page .footbrand span{color:var(--accent)}
@@ -505,11 +465,9 @@ html[data-theme="light"] .webdev-page nav a[aria-current=page]{color:#102d19}
 html[data-theme="light"] .webdev-page .lead{color:#41694a}
 html[data-theme="light"] .webdev-page .project{border-color:rgba(13,102,45,.2);background:linear-gradient(125deg,rgba(217,247,224,.9),rgba(247,255,248,.96) 62%,rgba(221,249,228,.8));box-shadow:0 18px 55px rgba(17,83,37,.08),inset 0 0 28px rgba(44,170,79,.045)}
 html[data-theme="light"] .webdev-page .project h3{color:#164c27}
-html[data-theme="light"] .webdev-page .ghost-card{color:#497552;background:rgba(43,164,76,.05)}
 html[data-theme="light"] .webdev-page .footbrand{color:#164c27}
 
 @media(max-width:760px){
-  .home-center{padding-inline:4px}
   .home-wordmark{font-size:clamp(2.7rem,14vw,6rem);margin-bottom:19px;letter-spacing:-.105em}
   .home-welcome{max-width:34ch;padding-inline:4px;font-size:clamp(1.12rem,5vw,1.6rem)}
   .home-welcome.long{font-size:clamp(1rem,4.2vw,1.4rem)}
@@ -538,9 +496,6 @@ html[data-theme="light"] .webdev-page .footbrand{color:#164c27}
 .oasis-hero .hero-grid{grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr)}
 .oasis-page .marquee-track{width:max-content;will-change:transform;animation:marquee 30s linear infinite}
 .oasis-page .marquee-group{width:max-content}
-
-.bento .b-web:before{background:radial-gradient(circle at 100% 100%,rgba(25,199,91,.34),transparent 62%),radial-gradient(circle at 10% 0%,rgba(114,255,145,.10),transparent 50%)}
-.bento .b-web .ico{color:#72ff91;border-color:rgba(114,255,145,.35);background:linear-gradient(145deg,rgba(25,199,91,.22),rgba(255,255,255,.02))}
 .bug-report{margin:0 0 8px;padding:10px 17px;font-size:12px}
 .footer .right .bug-report{color:var(--text)}
 .album-cover{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:16px;margin:0 0 18px;border:1px solid var(--line)}

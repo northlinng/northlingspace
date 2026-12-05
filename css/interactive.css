@@ -4,20 +4,18 @@
 .btn.ghost{background:transparent}
 .arc-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:30px 26px;width:min(1180px,calc(100% - 40px));margin:14px auto 60px;align-items:start}
 .arc-win{margin:0}
-.a-term{grid-column:1/13}
-.a-room{grid-column:1/13}.a-scene{grid-column:1/8}.a-pick{grid-column:8/13}
 @media(max-width:900px){.arc-grid{grid-template-columns:minmax(0,1fr);gap:24px}.arc-grid>*{grid-column:1/-1!important}}
 
 /* кошелёк */
 .wallet{display:flex;flex-wrap:wrap;margin-top:20px;padding:10px 14px;max-width:100%;border:1px solid var(--line2);background:rgba(255,255,255,.07)}
-.wallet small{color:var(--muted);font:700 12px var(--body)}.wcoin{font-size:22px}
+.wallet small{color:var(--muted);font:700 12px var(--body)}
 .arc-msg{min-height:1.6em;margin:14px 0 10px;text-align:center;font:800 15px var(--body);color:var(--soft)}
 .arc-row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .arc-pick{margin:12px 0;color:var(--soft);font:600 14px var(--body)}
-.bets,.modes,.choices{display:flex;flex-wrap:wrap;gap:6px}
-.bets button,.modes button,.choices button{padding:7px 13px;border-radius:999px;border:1px solid var(--line2);background:rgba(255,255,255,.07);color:var(--text);font:800 12px var(--body);cursor:pointer;transition:transform .15s,background .15s}
-.bets button:hover,.modes button:hover,.choices button:hover{background:rgba(255,255,255,.16);transform:translateY(-1px)}
-.bets button.on,.modes button.on,.choices button.on{background:var(--accent);color:#10101b;border-color:transparent}
+.bets,.choices{display:flex;flex-wrap:wrap;gap:6px}
+.bets button,.choices button{padding:7px 13px;border-radius:999px;border:1px solid var(--line2);background:rgba(255,255,255,.07);color:var(--text);font:800 12px var(--body);cursor:pointer;transition:transform .15s,background .15s}
+.bets button:hover,.choices button:hover{background:rgba(255,255,255,.16);transform:translateY(-1px)}
+.bets button.on,.choices button.on{background:var(--accent);color:#10101b;border-color:transparent}
 .choices .red:not(.on){box-shadow:inset 0 0 0 1px #e0475b;color:#ff9aa8}.choices .black:not(.on){box-shadow:inset 0 0 0 1px #6c6a8a}
 .paytable{margin-top:14px;color:var(--muted);font:600 13px/1.5 var(--body)}.paytable summary{cursor:pointer;font-weight:800;color:var(--soft)}
 
@@ -59,26 +57,15 @@ html[data-theme="light"] .num.black{background:#34305c}
 
 /* аниме: комната с фонариком */
 .room{position:relative;--mx:50%;--my:62%;--rx:0deg;--ry:0deg;border-radius:12px;overflow:hidden;cursor:crosshair;touch-action:pan-y;perspective:1100px;background:#0b0a14}
-.room-in{position:relative;transform:rotateX(var(--rx)) rotateY(var(--ry)) scale(1.04);transition:transform .25s ease-out}
-.room-in img{display:block;width:100%;height:auto}
-.room-dark{position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle min(44vw,340px) at var(--mx) var(--my),rgba(4,3,12,0) 0,rgba(4,3,12,.18) 45%,rgba(4,3,12,.74) 100%);transition:background .12s}
-.room.flick .room-dark{background:rgba(4,3,12,.96)}
-.room-vhs{position:absolute;inset:0;pointer-events:none;mix-blend-mode:multiply;opacity:.32;background:repeating-linear-gradient(0deg,rgba(0,0,0,.5) 0 1px,transparent 1px 3px);animation:vhs 7s steps(2) infinite}
 @keyframes vhs{50%{transform:translateY(1.5px)}}
-.a-room figcaption{margin:12px 2px 0}
 
 /* аниме: сцена и гача */
-.scene-box{border-radius:12px;overflow:hidden;border:1px solid var(--line2);margin-bottom:12px}
-
-.pick-h{font:800 20px var(--body);margin:0 0 14px}
 .pick-card{display:flex;flex-direction:column;gap:4px;min-height:170px;margin-bottom:14px;padding:16px;border-radius:14px;border:1px solid var(--line2);background:linear-gradient(160deg,rgba(255,255,255,.1),rgba(255,255,255,.03))}
 .pick-card small{color:var(--accent);font:700 11px var(--mono);letter-spacing:.1em;text-transform:uppercase}
 .pick-card b{font:800 22px/1.2 var(--body)}.pick-card span{color:var(--muted);font:700 13px var(--body)}
 .pick-card p{margin:6px 0 0;color:var(--soft);font:600 14px/1.5 var(--body)}
 .pick-card.pop{animation:pickpop .45s cubic-bezier(.2,1.2,.3,1)}
 @keyframes pickpop{from{opacity:0;transform:translateY(10px) scale(.96)}}
-.pick-hist{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:14px 0 0;padding:0}
-.pick-hist li{padding:4px 10px;border-radius:999px;border:1px solid var(--line2);font:700 12px var(--body);color:var(--muted)}
 
 /* появление при прокрутке (js/fx.js) */
 .reveal{opacity:0;translate:0 20px;transition:opacity .6s ease var(--rd,0ms),translate .65s cubic-bezier(.2,.8,.2,1) var(--rd,0ms)}
@@ -88,7 +75,7 @@ html.no-anim .reveal{opacity:1;translate:none;transition:none}
 /* konami */
 html.konami{animation:konami 2.4s ease}
 @keyframes konami{50%{filter:hue-rotate(180deg) saturate(1.5)}}
-@media(prefers-reduced-motion:reduce){html.konami{animation:none}.room-vhs{animation:none}.reveal{opacity:1;translate:none;transition:none}}
+@media(prefers-reduced-motion:reduce){html.konami{animation:none}.reveal{opacity:1;translate:none;transition:none}}
 .btn[hidden],#termMatrix[hidden]{display:none!important}
 
 /* в таскбаре теперь 7 вкладок, на средних экранах сжимаем кнопки */
@@ -108,7 +95,7 @@ html.konami{animation:konami 2.4s ease}
    (сиреневый, розовый, голубой), просто громче.
    ===================================================================== */
 .arcade-page{--pg:linear-gradient(180deg,#c6adff 0,#7a4cf0 49%,#5a2fd0 50%,#8a63f2 100%);--gold:#ffd24a;--pink:#ff9fe5;--cy:#9fe9ff}
-.arcade-page .bets button.on,.arcade-page .modes button.on,.arcade-page .choices button.on{background:var(--pg);color:#fff;border-color:rgba(255,255,255,.7);box-shadow:0 0 12px rgba(190,150,255,.7)}
+.arcade-page .bets button.on,.arcade-page .choices button.on{background:var(--pg);color:#fff;border-color:rgba(255,255,255,.7);box-shadow:0 0 12px rgba(190,150,255,.7)}
 .coin{width:1.15em;height:1.15em;vertical-align:-.2em;display:inline-block;flex:none}
 .coin.big{width:46px;height:46px;filter:drop-shadow(0 0 10px rgba(255,200,60,.8))}
 

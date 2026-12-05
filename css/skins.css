@@ -25,10 +25,8 @@
 .nl-min>*:not(.eyebrow):not(.nl-wc):not(.hero-text){opacity:0;pointer-events:none}
 .nl-min .hero-text>*:not(.eyebrow){opacity:0;pointer-events:none}
 .nl-min{transition-delay:0s!important;min-height:0!important;padding-top:0!important;padding-bottom:0!important}
-.nl-pop{animation:nl-pop .55s cubic-bezier(.34,1.56,.64,1)}
 @keyframes nl-pop{0%{scale:.96}45%{scale:1.025}100%{scale:1}}
 html.no-anim .sec>.wrap,html.no-anim .hero>.wrap,html.no-anim .win{transition:none}
-html.no-anim .nl-pop{animation:none}
 
 /* ═══ iPod: лавандовый экран ═══ */
 .ipod{--lcd-a:#efe8ff;--lcd-b:#cdbff6;--lcd-ink:#2a1d6e;--lcd-sel:#5a35d8;--lcd-selink:#fff}
@@ -93,7 +91,7 @@ html[data-skin="aero"][data-theme] .card,html[data-skin="aero"][data-theme] .con
 html[data-skin="aero"][data-theme] .card:nth-child(2n){--tile:radial-gradient(circle at 100% 0,rgba(110,215,255,.34),transparent 55%)}
 html[data-skin="aero"][data-theme] .card:nth-child(3n){--tile:radial-gradient(circle at 100% 0,rgba(255,255,255,.5),transparent 55%)}
 /* таскбар = Windows 7: стеклянная панель с зелёным блеском снизу */
-html[data-skin="aero"] .taskbar,html[data-skin="aero"] .dock,html[data-skin="aero"] .pill{box-shadow:0 -8px 30px rgba(0,60,120,.45),inset 0 1px 0 rgba(255,255,255,.9),inset 0 -10px 18px rgba(110,230,255,.18)}
+html[data-skin="aero"] .pill{box-shadow:0 -8px 30px rgba(0,60,120,.45),inset 0 1px 0 rgba(255,255,255,.9),inset 0 -10px 18px rgba(110,230,255,.18)}
 html[data-skin="aero"] .frame{border-color:#fff}
 html[data-skin="aero"] .tag,html[data-skin="aero"] .status{background:linear-gradient(180deg,rgba(255,255,255,.8),rgba(120,220,255,.3));color:#0a4a78;border-color:rgba(255,255,255,.9)}
 html[data-skin="aero"] .aero-spark{filter:hue-rotate(-60deg)}
@@ -217,9 +215,7 @@ html[data-skin="fluent"] nav a{text-shadow:none}
    ===================================================================== */
 /* ═══ круглые кнопки окна (все скины) ═══ */
 /* крестик не закрывает, а встряхивает окно */
-.nl-shake{animation:nl-shake .5s cubic-bezier(.36,.07,.19,.97)}
 @keyframes nl-shake{10%,90%{translate:-2px 0}20%,80%{translate:3px 0}30%,50%,70%{translate:-5px 0}40%,60%{translate:5px 0}}
-html.no-anim .nl-shake{animation:none}
 /* окна и кнопки Fluent тоже круглые */
 html[data-skin="fluent"] .sec>.wrap,html[data-skin="fluent"] .hero>.wrap,html[data-skin="fluent"] .win{border-radius:24px}
 html[data-skin="fluent"] .sec>.wrap:before,html[data-skin="fluent"] .hero>.wrap:before,html[data-skin="fluent"] .win:before{border-radius:24px 24px 0 0}
@@ -319,7 +315,6 @@ html[data-skin="fluent"] .nl-wc{top:7px;right:12px}
 .nl-max{position:fixed!important;inset:12px 12px 74px 12px!important;width:auto!important;height:auto!important;max-width:none!important;margin:0!important;z-index:90!important;overflow:auto!important;transform:none!important;translate:none!important;
   display:block!important;box-shadow:0 0 0 100vmax rgba(5,5,30,.5),0 30px 90px rgba(0,0,0,.55)!important}
 .nl-max.win-hero,.nl-max.win-about{display:flex!important;flex-direction:column;justify-content:center}
-.nl-ph{visibility:hidden}
 .nl-max .nl-wc{position:sticky;float:right;margin:-52px -2px 0 0;top:8px}
 @media(max-width:760px){.nl-max{inset:8px 8px 70px 8px!important}.nl-wc{gap:5px}}
 

@@ -27,11 +27,6 @@ html[data-skin="aero"] .pill:before{background:rgba(14,22,28,.6)}
 html[data-skin="aero"] .btn.primary{color:#10161b}
 html[data-skin="aero"] .oasis-page .btn.primary{background:linear-gradient(135deg,#f6efed,#5da7e4);box-shadow:0 8px 30px rgba(93,167,228,.35),inset 0 1px 0 rgba(255,255,255,.6)}
 
-html[data-skin="aero"] .float-chip{background:rgba(14,22,28,.62)}
-html[data-skin="aero"] .bento .b-arts:before{background:linear-gradient(0deg,rgba(9,14,18,.96) 8%,rgba(9,14,18,.55) 48%,rgba(50,94,130,.3))}
-html[data-skin="aero"] .bento .b-oasis:before{background:radial-gradient(circle at 100% 0%,rgba(93,167,228,.26),transparent 55%),radial-gradient(circle at 0% 100%,rgba(46,92,168,.30),transparent 55%)}
-html[data-skin="aero"] .bento .b-oasis .ico{color:#66b1ef}
-
 html[data-skin="aero"] .tile.sel svg{color:#10161b!important}
 html[data-skin="aero"] .toast{background:rgba(20,30,38,.9)}
 @media(max-width:760px){html[data-skin="aero"] nav{background:rgba(9,14,18,.94)}}
@@ -43,8 +38,6 @@ html[data-skin="aero"] .bside-card{background:linear-gradient(145deg,rgba(91,173
 html[data-skin="aero"][data-theme="light"] .bg{background:linear-gradient(160deg,#f5f8fb,var(--bg2) 60%,var(--bg))}
 html[data-skin="aero"][data-theme="light"] .pill{box-shadow:0 10px 34px rgba(37,60,79,.1),inset 0 1px 0 rgba(255,255,255,.9)}
 html[data-skin="aero"][data-theme="light"] nav a:hover,html[data-skin="aero"][data-theme="light"] nav a:focus-visible{background:rgba(29,46,60,.06)}
-
-html[data-skin="aero"][data-theme="light"] .float-chip{box-shadow:0 12px 30px rgba(37,60,79,.12)}
 html[data-skin="aero"][data-theme="light"] .card{box-shadow:0 12px 34px rgba(35,55,72,.045)}
 html[data-skin="aero"][data-theme="light"] .stat{background:rgba(30,49,64,.035)}
 html[data-skin="aero"][data-theme="light"] .toast{box-shadow:0 12px 40px rgba(35,55,72,.13)}
@@ -81,7 +74,7 @@ html[data-skin="aero"] .eyebrow:before,html[data-skin="aero"] .eyebrow.pillish:b
 html[data-skin="aero"] .frame:after{background:linear-gradient(155deg,rgba(255,255,255,.45) 0,rgba(255,255,255,.08) 36%,transparent 37%),linear-gradient(180deg,transparent 70%,rgba(10,70,120,.28))}
 
 html[data-skin="aero"] .ico{background:radial-gradient(circle at 50% 6%,rgba(255,255,255,.95) 0,rgba(255,255,255,.18) 46%,transparent 47%),linear-gradient(180deg,#96d0ff,#338ed8 58%,#78c2ff);box-shadow:0 4px 12px rgba(15,89,150,.5),inset 0 -6px 10px rgba(0,66,120,.38);text-shadow:0 1px 2px rgba(0,55,100,.6)}
-html[data-skin="aero"] .bento .b-oasis .ico,html[data-skin="aero"] .app-oasis .ico{background:radial-gradient(circle at 50% 6%,rgba(255,255,255,.95) 0,rgba(255,255,255,.18) 46%,transparent 47%),linear-gradient(180deg,#9ad2ff,#247cc4 58%,#78bbf2)}
+html[data-skin="aero"] .app-oasis .ico{background:radial-gradient(circle at 50% 6%,rgba(255,255,255,.95) 0,rgba(255,255,255,.18) 46%,transparent 47%),linear-gradient(180deg,#9ad2ff,#247cc4 58%,#78bbf2)}
 html[data-skin="aero"] .contact-discord .ico{background:radial-gradient(circle at 50% 6%,rgba(255,255,255,.95) 0,rgba(255,255,255,.18) 46%,transparent 47%),linear-gradient(180deg,#9ad2ff,#4a9adc 58%,#7ec0f6)}
 
 html[data-skin="aero"] .contact-channel .ico{background:radial-gradient(circle at 50% 6%,rgba(255,255,255,.95) 0,rgba(255,255,255,.18) 46%,transparent 47%),linear-gradient(180deg,#b4ddff,#569cd6 58%,#8ac2f0)}
@@ -154,17 +147,15 @@ html[data-skin="aero"] .brand:hover .orb .nlogo{filter:drop-shadow(0 0 6px #b6ff
 html[data-skin="aero"] .ipod{--body-a:#eef5fb;--body-b:#c6dbec;--wheel-ink:#4f6d86;--cbtn:#ddebf6;box-shadow:0 18px 50px rgba(2,23,40,.55),inset 0 1px 0 #fff,inset 0 -3px 8px rgba(40,95,140,.25);color:#182e40}
 html[data-skin="aero"]:not([data-theme="light"]) .ipod{color:#eaf6ff}
 html[data-skin="aero"] .ipod-screen{background:#0a1722}
-html[data-skin="aero"] .bets button.on,html[data-skin="aero"] .modes button.on,html[data-skin="aero"] .choices button.on{color:#10161b}
+html[data-skin="aero"] .bets button.on,html[data-skin="aero"] .choices button.on{color:#10161b}
 html[data-skin="aero"] .reel{background:linear-gradient(180deg,#f0f8ff,#cce8ff 50%,#f0f8ff);box-shadow:inset 0 6px 10px rgba(20,75,120,.35),inset 0 -6px 10px rgba(20,75,120,.35)}
 html[data-skin="aero"] .ball{background:radial-gradient(circle at 35% 30%,#fff,#cfdce6)}
 html[data-skin="aero"] .num.black{background:#182a38}
 html[data-skin="aero"][data-theme="light"] .num.black{background:#30485c}
 html[data-skin="aero"] .term{background:#060b0f}
 html[data-skin="aero"] .room{background:#0a1014}
-html[data-skin="aero"] .room-dark{background:radial-gradient(circle min(44vw,340px) at var(--mx) var(--my),rgba(3,8,12,0) 0,rgba(3,8,12,.18) 45%,rgba(3,8,12,.74) 100%)}
-html[data-skin="aero"] .room.flick .room-dark{background:rgba(3,8,12,.96)}
 html[data-skin="aero"] .arcade-page{--pg:linear-gradient(180deg,#addaff 0,#4ca6f0 49%,#2f88d0 50%,#63b2f2 100%);--pink:#9fffcf}
-html[data-skin="aero"] .arcade-page .bets button.on,html[data-skin="aero"] .arcade-page .modes button.on,html[data-skin="aero"] .arcade-page .choices button.on{box-shadow:0 0 12px rgba(150,208,255,.7)}
+html[data-skin="aero"] .arcade-page .bets button.on,html[data-skin="aero"] .arcade-page .choices button.on{box-shadow:0 0 12px rgba(150,208,255,.7)}
 html[data-skin="aero"] .neon{text-shadow:0 0 6px #fff,0 0 18px var(--pink),0 0 38px var(--pink),0 0 70px #6cbdff}
 html[data-skin="aero"] .meter i{background:linear-gradient(90deg,#9fffcf,#ffd24a)}
 html[data-skin="aero"] .adtoggle input{accent-color:#63b2f2}
@@ -367,11 +358,6 @@ html[data-skin="fluent"] .pill:before{background:rgba(16,17,26,.6)}
 html[data-skin="fluent"] .btn.primary{color:#121319}
 html[data-skin="fluent"] .oasis-page .btn.primary{background:linear-gradient(135deg,#f6efed,#707dd1);box-shadow:0 8px 30px rgba(112,125,209,.35),inset 0 1px 0 rgba(255,255,255,.6)}
 
-html[data-skin="fluent"] .float-chip{background:rgba(16,17,26,.62)}
-html[data-skin="fluent"] .bento .b-arts:before{background:linear-gradient(0deg,rgba(10,11,17,.96) 8%,rgba(10,11,17,.55) 48%,rgba(61,69,119,.3))}
-html[data-skin="fluent"] .bento .b-oasis:before{background:radial-gradient(circle at 100% 0%,rgba(112,125,209,.26),transparent 55%),radial-gradient(circle at 0% 100%,rgba(46,92,168,.30),transparent 55%)}
-html[data-skin="fluent"] .bento .b-oasis .ico{color:#7986dc}
-
 html[data-skin="fluent"] .tile.sel svg{color:#121319!important}
 html[data-skin="fluent"] .toast{background:rgba(23,24,35,.9)}
 @media(max-width:760px){html[data-skin="fluent"] nav{background:rgba(10,11,17,.94)}}
@@ -383,8 +369,6 @@ html[data-skin="fluent"] .bside-card{background:linear-gradient(145deg,rgba(112,
 html[data-skin="fluent"][data-theme="light"] .bg{background:linear-gradient(160deg,#f6f6fa,var(--bg2) 60%,var(--bg))}
 html[data-skin="fluent"][data-theme="light"] .pill{box-shadow:0 10px 34px rgba(43,47,73,.1),inset 0 1px 0 rgba(255,255,255,.9)}
 html[data-skin="fluent"][data-theme="light"] nav a:hover,html[data-skin="fluent"][data-theme="light"] nav a:focus-visible{background:rgba(33,36,56,.06)}
-
-html[data-skin="fluent"][data-theme="light"] .float-chip{box-shadow:0 12px 30px rgba(43,47,73,.12)}
 html[data-skin="fluent"][data-theme="light"] .card{box-shadow:0 12px 34px rgba(40,44,67,.045)}
 html[data-skin="fluent"][data-theme="light"] .stat{background:rgba(35,38,59,.035)}
 html[data-skin="fluent"][data-theme="light"] .toast{box-shadow:0 12px 40px rgba(40,44,67,.13)}
@@ -420,7 +404,6 @@ html[data-skin="fluent"] .webdev-page .status:before{box-shadow:0 0 12px rgba(13
 html[data-skin="fluent"] .webdev-page .tag{border-color:rgba(134,235,222,.2);background:rgba(61,179,163,.07)}
 html[data-skin="fluent"] .webdev-page .btn.primary{color:#050e0d;border-color:rgba(177,242,234,.6);background:linear-gradient(135deg,#b1f2ea,#50cfbe 60%,#279889);box-shadow:0 8px 30px rgba(62,188,171,.22),inset 0 1px 0 rgba(255,255,255,.55)}
 html[data-skin="fluent"] .webdev-page .btn.primary:hover{box-shadow:0 12px 42px rgba(62,188,171,.34),inset 0 1px 0 rgba(255,255,255,.62)}
-html[data-skin="fluent"] .webdev-page .ghost-card{border-color:rgba(134,235,222,.3);background:rgba(24,69,63,.09)}
 html[data-skin="fluent"] .webdev-page .footer{border-color:rgba(112,232,216,.14)}
 html[data-skin="fluent"] .webdev-page .footbrand{color:#e3fbf7}
 html[data-skin="fluent"] .webdev-page .toast{border-color:rgba(134,235,222,.35)}
@@ -431,13 +414,10 @@ html[data-skin="fluent"][data-theme="light"] .webdev-page nav a:hover,html[data-
 html[data-skin="fluent"][data-theme="light"] .webdev-page nav a[aria-current=page]{color:#142926}
 html[data-skin="fluent"][data-theme="light"] .webdev-page .project{border-color:rgba(25,90,81,.2);background:linear-gradient(125deg,rgba(221,243,240,.9),rgba(248,254,253,.96) 62%,rgba(225,245,242,.8));box-shadow:0 18px 55px rgba(26,74,67,.08),inset 0 0 28px rgba(62,152,140,.045)}
 html[data-skin="fluent"][data-theme="light"] .webdev-page .project h3{color:#1e443f}
-html[data-skin="fluent"][data-theme="light"] .webdev-page .ghost-card{background:rgba(60,147,135,.05)}
 html[data-skin="fluent"][data-theme="light"] .webdev-page .footbrand{color:#1e443f}
 html[data-skin="fluent"] .home-reroll{border-color:rgba(178,186,242,.18);background:rgba(178,186,242,.025)}
 html[data-skin="fluent"] .home-reroll:hover{background:rgba(178,186,242,.09);border-color:rgba(178,186,242,.38);box-shadow:0 4px 14px rgba(133,143,206,.08)}
 html[data-skin="fluent"] .contact-discord .ico{color:#6e7cdc;border-color:rgba(110,124,220,.35)}
-html[data-skin="fluent"] .bento .b-web:before{background:radial-gradient(circle at 100% 100%,rgba(49,175,158,.34),transparent 62%),radial-gradient(circle at 10% 0%,rgba(134,235,222,.10),transparent 50%)}
-html[data-skin="fluent"] .bento .b-web .ico{color:#86ebde;border-color:rgba(134,235,222,.35);background:linear-gradient(145deg,rgba(49,175,158,.22),rgba(255,255,255,.02))}
 html[data-skin="fluent"] .oasis-page{--tb1:#a8b2f1;--tb2:#3a4aae}
 html[data-skin="fluent"] .webdev-page{--tb1:#8ed9cf;--tb2:#2a8e81}
 html[data-skin="fluent"] ::selection{background:#818feb}
@@ -459,7 +439,7 @@ html[data-skin="fluent"] .eyebrow:before,html[data-skin="fluent"] .eyebrow.pilli
 html[data-skin="fluent"] .frame:after{background:linear-gradient(155deg,rgba(255,255,255,.45) 0,rgba(255,255,255,.08) 36%,transparent 37%),linear-gradient(180deg,transparent 70%,rgba(25,36,105,.28))}
 
 html[data-skin="fluent"] .ico{background:radial-gradient(circle at 50% 6%,rgba(255,255,255,.95) 0,rgba(255,255,255,.18) 46%,transparent 47%),linear-gradient(180deg,#a5aff0,#4a5ac1 58%,#8b98ec);box-shadow:0 4px 12px rgba(34,47,131,.5),inset 0 -6px 10px rgba(17,28,103,.38);text-shadow:0 1px 2px rgba(14,24,86,.6)}
-html[data-skin="fluent"] .bento .b-oasis .ico,html[data-skin="fluent"] .app-oasis .ico{background:radial-gradient(circle at 50% 6%,rgba(255,255,255,.95) 0,rgba(255,255,255,.18) 46%,transparent 47%),linear-gradient(180deg,#a8b2f1,#3a4aae 58%,#8995e1)}
+html[data-skin="fluent"] .app-oasis .ico{background:radial-gradient(circle at 50% 6%,rgba(255,255,255,.95) 0,rgba(255,255,255,.18) 46%,transparent 47%),linear-gradient(180deg,#a8b2f1,#3a4aae 58%,#8995e1)}
 html[data-skin="fluent"] .app-web .ico{background:radial-gradient(circle at 50% 6%,rgba(255,255,255,.95) 0,rgba(255,255,255,.18) 46%,transparent 47%),linear-gradient(180deg,#9de2d9,#2b9284 58%,#74cbbf)}
 html[data-skin="fluent"] .contact-discord .ico{background:radial-gradient(circle at 50% 6%,rgba(255,255,255,.95) 0,rgba(255,255,255,.18) 46%,transparent 47%),linear-gradient(180deg,#a8b2f1,#5e6cc8 58%,#8f9ae5)}
 
@@ -538,17 +518,15 @@ html[data-skin="fluent"] .brand:hover .orb .nlogo{filter:drop-shadow(0 0 6px #c0
 html[data-skin="fluent"] .ipod{--body-a:#f0f1f9;--body-b:#cbcfe7;--wheel-ink:#575c7e;--cbtn:#e1e3f2;box-shadow:0 18px 50px rgba(7,11,35,.55),inset 0 1px 0 #fff,inset 0 -3px 8px rgba(54,64,126,.25);color:#1e213a}
 html[data-skin="fluent"]:not([data-theme="light"]) .ipod{color:#edeffc}
 html[data-skin="fluent"] .ipod-screen{background:#0d101f}
-html[data-skin="fluent"] .bets button.on,html[data-skin="fluent"] .modes button.on,html[data-skin="fluent"] .choices button.on{color:#121319}
+html[data-skin="fluent"] .bets button.on,html[data-skin="fluent"] .choices button.on{color:#121319}
 html[data-skin="fluent"] .reel{background:linear-gradient(180deg,#f2f4fd,#d3d8f8 50%,#f2f4fd);box-shadow:inset 0 6px 10px rgba(34,44,106,.35),inset 0 -6px 10px rgba(34,44,106,.35)}
 html[data-skin="fluent"] .ball{background:radial-gradient(circle at 35% 30%,#fff,#d2d4e3)}
 html[data-skin="fluent"] .num.black{background:#1c2034}
 html[data-skin="fluent"][data-theme="light"] .num.black{background:#363a56}
 html[data-skin="fluent"] .term{background:#07080e}
 html[data-skin="fluent"] .room{background:#0b0c13}
-html[data-skin="fluent"] .room-dark{background:radial-gradient(circle min(44vw,340px) at var(--mx) var(--my),rgba(4,5,11,0) 0,rgba(4,5,11,.18) 45%,rgba(4,5,11,.74) 100%)}
-html[data-skin="fluent"] .room.flick .room-dark{background:rgba(4,5,11,.96)}
 html[data-skin="fluent"] .arcade-page{--pg:linear-gradient(180deg,#b8c0f4 0,#6373d9 49%,#4655b9 50%,#7785de 100%);--pink:#acf2e8}
-html[data-skin="fluent"] .arcade-page .bets button.on,html[data-skin="fluent"] .arcade-page .modes button.on,html[data-skin="fluent"] .arcade-page .choices button.on{box-shadow:0 0 12px rgba(165,175,240,.7)}
+html[data-skin="fluent"] .arcade-page .bets button.on,html[data-skin="fluent"] .arcade-page .choices button.on{box-shadow:0 0 12px rgba(165,175,240,.7)}
 html[data-skin="fluent"] .neon{text-shadow:0 0 6px #fff,0 0 18px var(--pink),0 0 38px var(--pink),0 0 70px #818fea}
 html[data-skin="fluent"] .meter i{background:linear-gradient(90deg,#acf2e8,#ffd24a)}
 html[data-skin="fluent"] .adtoggle input{accent-color:#7785de}
