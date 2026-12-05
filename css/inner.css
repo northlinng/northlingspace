@@ -24,7 +24,7 @@ html[data-theme] :is(.arts3,.photos3) .gal-head>.wrap{width:min(860px,calc(100% 
   /* Oasis: короткие списки стоят парами */
   main.oasis3{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:22px;width:min(1120px,calc(100% - 40px));margin-inline:auto;align-items:start}
   .oasis3>*{grid-column:1/-1;min-width:0}
-  html[data-theme] .oasis3>.sec>.wrap{width:100%;translate:none}
+  html[data-theme] .oasis3>.sec>.wrap{width:100%}
   html[data-theme] .oasis3>.oasis-songs,html[data-theme] .oasis3>.oasis-deepcuts{grid-column:1}
   html[data-theme] .oasis3>.oasis-b-sides,html[data-theme] .oasis3>#listen{grid-column:2;margin-top:16px}
   .oasis-page .oasis3 #oasisSongs.tracklist{grid-template-columns:minmax(0,1fr)}

@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400..900&family=Unbounded:wght@400..800&display=swap" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400..900&family=Unbounded:wght@400..800&display=swap"></noscript>
 <!-- common:head -->
-<link rel="stylesheet" href="css/base.css?v=302"><link rel="stylesheet" href="css/theme.css?v=302"><link rel="stylesheet" href="css/player.css?v=302"><link rel="stylesheet" href="css/interactive.css?v=302"><link rel="stylesheet" href="css/toys-about.css?v=302"><link rel="stylesheet" href="css/tiles.css?v=302"><link rel="stylesheet" href="css/skins-auto.css?v=302"><link rel="stylesheet" href="css/skins.css?v=302"><link rel="stylesheet" href="css/pages.css?v=302"><link rel="stylesheet" href="css/home.css?v=302"><link rel="stylesheet" href="css/inner.css?v=302">
+<link rel="stylesheet" href="css/base.css?v=303"><link rel="stylesheet" href="css/theme.css?v=303"><link rel="stylesheet" href="css/player.css?v=303"><link rel="stylesheet" href="css/interactive.css?v=303"><link rel="stylesheet" href="css/toys-about.css?v=303"><link rel="stylesheet" href="css/tiles.css?v=303"><link rel="stylesheet" href="css/skins-auto.css?v=303"><link rel="stylesheet" href="css/skins.css?v=303"><link rel="stylesheet" href="css/pages.css?v=303"><link rel="stylesheet" href="css/home.css?v=303"><link rel="stylesheet" href="css/inner.css?v=303">
 <script>
 try { const saved = localStorage.getItem('northling-theme'); if (saved === 'light' || saved === 'dark') document.documentElement.dataset.theme = saved; } catch (_) {}
 try { const sk = localStorage.getItem('northling-skin'); document.documentElement.dataset.skin = (sk === 'aero' || sk === 'fluent') ? sk : 'classic'; } catch (_) {}
@@ -115,23 +115,24 @@ if(s.perf==='on'||(s.perf!=='off'&&weak))r.add('lite');if(s.noAnim)r.add('no-ani
 <!-- /common:footer -->
 <div class="toast" role="status" aria-live="polite"></div>
 <!-- common:scripts -->
-<script src="js/core.js?v=302"></script>
-<script src="js/gallery.js?v=302"></script>
-<script src="js/oasis.js?v=302"></script>
-<script src="js/content.js?v=302"></script>
-<script src="js/main.js?v=302"></script>
-<script src="js/game.js?v=302"></script>
-<script src="js/fx.js?v=302"></script>
-<script src="js/arcade.js?v=302"></script>
-<script src="js/anime.js?v=302"></script>
-<script src="js/terminal.js?v=302"></script>
-<script src="js/about.js?v=302"></script>
-<script src="js/bytebeat.js?v=302"></script>
-<script src="js/toys.js?v=302"></script>
-<script src="js/aero.js?v=302"></script>
-<script src="js/settings.js?v=302"></script>
-<script src="js/player.js?v=302" defer></script>
-<script src="js/ipod.js?v=302" defer></script>
-<script src="js/router.js?v=302"></script>
+<script>try{const t=JSON.parse(localStorage.getItem("northling-texts")||"{}");document.querySelectorAll("[data-site-content]").forEach(n=>{const v=t[n.dataset.siteContent];if(typeof v==="string")n.textContent=v})}catch(_){}</script>
+<script src="js/core.js?v=303"></script>
+<script src="js/gallery.js?v=303"></script>
+<script src="js/oasis.js?v=303"></script>
+<script src="js/content.js?v=303"></script>
+<script src="js/main.js?v=303"></script>
+<script src="js/game.js?v=303"></script>
+<script src="js/fx.js?v=303"></script>
+<script src="js/arcade.js?v=303"></script>
+<script src="js/anime.js?v=303"></script>
+<script src="js/terminal.js?v=303"></script>
+<script src="js/about.js?v=303"></script>
+<script src="js/bytebeat.js?v=303"></script>
+<script src="js/toys.js?v=303"></script>
+<script src="js/aero.js?v=303"></script>
+<script src="js/settings.js?v=303"></script>
+<script src="js/player.js?v=303" defer></script>
+<script src="js/ipod.js?v=303" defer></script>
+<script src="js/router.js?v=303"></script>
 <!-- /common:scripts -->
 </body></html>

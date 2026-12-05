@@ -203,8 +203,6 @@ h3{font:600 20px/1.25 var(--display);margin:0 0 8px}
 .footer .mono{font:500 11px var(--mono);letter-spacing:.06em}
 
 /* ——— появление ——— */
-.js .rv{opacity:0;translate:0 26px;transition:opacity .8s var(--ease),translate .8s var(--ease);transition-delay:var(--d,0s)}
-.js .rv.in{opacity:1;translate:0 0}
 
 /* ——— адаптив ——— */
 @media(max-width:900px){
@@ -249,7 +247,6 @@ h3{font:600 20px/1.25 var(--display);margin:0 0 8px}
 @media(prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   *,*:before,*:after{animation:none!important;transition:none!important}
-  .js .rv{opacity:1;translate:none}
 }
 
 /* ——— мелочи ——— */

@@ -46,7 +46,6 @@ html.no-anim #aeroBar{display:none}
 
 /* страницы «въезжают» при загрузке и при переходе */
 @keyframes page-in{from{opacity:0;translate:0 18px}}
-main{animation:page-in .6s var(--ease) backwards}
 html.no-anim main{animation:none}
 @media(prefers-reduced-motion:reduce){main{animation:none}}
 
@@ -339,10 +338,6 @@ html[data-theme="light"] .ab-hero h1{background:linear-gradient(180deg,#6a3fe0 0
 .ab-sections{min-width:0}
 
 /* появление */
-.js .ab-r{--rt:opacity .75s var(--ease) calc(var(--i,0)*70ms),translate .75s var(--ease) calc(var(--i,0)*70ms);opacity:0;translate:0 28px;transition:var(--rt)}
-.js .ab-r.in{opacity:1;translate:0 0}
-html.no-anim .ab-r{opacity:1!important;translate:none!important;transition:none!important}
-@media(prefers-reduced-motion:reduce){.js .ab-r{opacity:1;translate:none;transition:none}}
 
 /* панели разделов */
 .ab-pane{position:relative;margin:0 0 34px;padding:clamp(20px,3vw,36px);border-radius:28px;border:1px solid var(--line2);overflow:hidden;

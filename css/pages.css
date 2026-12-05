@@ -327,8 +327,8 @@ html.js:not(.site-ready) .eyebrow[data-site-content]{visibility:visible}
   .desk>.win-contacts{align-self:start;translate:10px 0}
   .desk>.win-hero{display:flex;flex-direction:column;justify-content:center}
   .desk>.win-photo{translate:0 10px}
-  main:not(.desk)>.sec:nth-of-type(odd)>.wrap,main:not(.desk)>div>.sec:nth-of-type(odd)>.wrap{translate:-10px 0}
-  main:not(.desk)>.sec:nth-of-type(even)>.wrap,main:not(.desk)>div>.sec:nth-of-type(even)>.wrap{translate:12px 0}
+  main:not(.desk,.oasis3)>.sec:nth-of-type(odd)>.wrap,main:not(.desk,.oasis3)>div>.sec:nth-of-type(odd)>.wrap{translate:-10px 0}
+  main:not(.desk,.oasis3)>.sec:nth-of-type(even)>.wrap,main:not(.desk,.oasis3)>div>.sec:nth-of-type(even)>.wrap{translate:12px 0}
 }
 .ab-proj .ab-proj-body{padding-right:56px}
 .oasis-page .cards:not(#oasisSongs){align-items:start}

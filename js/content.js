@@ -73,7 +73,8 @@
     const here = location.pathname.replace(/^\/+/, "").replace(/\.html$/, "") || "index";
     if (hidden.has(here)) { location.replace("index.html"); return; }
     document.dispatchEvent(new CustomEvent("nl:hidden"));
-    // 1. Тексты
+    // 1. Тексты (копия в localStorage нужна, чтобы при следующем заходе поставить их до отрисовки)
+    try { localStorage.setItem("northling-texts", JSON.stringify(data)); } catch (_) {}
     document.querySelectorAll("[data-site-content]").forEach(node => {
       const value = data[node.dataset.siteContent];
       if (typeof value === "string") node.textContent = value;
