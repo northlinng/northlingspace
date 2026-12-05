@@ -171,8 +171,6 @@ html.no-anim .bb-status[data-k=wait] i{animation:none}
 @media(min-width:1001px){
   .desk>.win-hero{align-self:stretch}
   .desk>.win-photo{transform:none}
-  .desk>.win-apps{display:flex;flex-direction:column}
-  .desk>.win-apps .section-head{flex:none}
 
 }
 /* пять контактов вместо четырёх: чуть плотнее */
@@ -316,15 +314,9 @@ html[data-skin] .contact-github .ico{color:#fff;border-color:rgba(255,255,255,.8
 
 /* ——— окна без раздутости, стоят чуть вразнобой, как на настоящем столе ——— */
 html.js:not(.site-ready) .eyebrow[data-site-content]{visibility:visible}
-.win-apps .apps{gap:10px}
-.win-apps .apps .card.app{min-height:0;padding:16px 18px}
 .win-contacts .contact .v{overflow-wrap:anywhere}
 .win-contacts .contact-email .v{font-size:11.5px;letter-spacing:-.01em}
 @media(min-width:1001px){
-  .desk>.win-apps{align-self:start;margin-top:12px}
-  .desk>.win-apps .apps{flex:none;grid-auto-rows:auto}
-  .desk>.win-about{align-self:start}
-  .desk>.win-contacts{align-self:start;translate:10px 0}
   .desk>.win-hero{display:flex;flex-direction:column;justify-content:center}
   .desk>.win-photo{translate:0 10px}
   main:not(.desk,.oasis3)>.sec:nth-of-type(odd)>.wrap,main:not(.desk,.oasis3)>div>.sec:nth-of-type(odd)>.wrap{translate:-10px 0}

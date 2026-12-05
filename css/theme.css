@@ -10,7 +10,7 @@
   --display:'Unbounded','Nunito','Segoe UI',sans-serif;
   --body:'Nunito','Segoe UI','Frutiger',-apple-system,sans-serif;
   --mono:'Nunito','Segoe UI',sans-serif;
-  --r:16px;}
+  --r:16px}
 html[data-theme="light"]{
   --sky1:#a48fff;--sky2:#cdc0ff;--sky3:#f5f0ff;
   --bg:#e5dcff;--bg2:#f5f0ff;--panel:#fff;
@@ -19,7 +19,7 @@ html[data-theme="light"]{
   --blob1:rgba(255,255,255,.85);--blob2:rgba(255,160,230,.45);--blob3:rgba(150,220,255,.5);
   --g-top:rgba(255,255,255,.95);--g-mid:rgba(255,255,255,.62);--g-low:rgba(236,226,255,.55);--g-end:rgba(255,255,255,.75);
   --shadow:rgba(90,55,185,.3);--ts:0 1px 0 rgba(255,255,255,.85);
-  --win:rgba(255,255,255,.55);}
+  --win:rgba(255,255,255,.55)}
 .oasis-page{--tb1:#ff9aa6;--tb2:#c4243e}
 .webdev-page{--tb1:#7fe8a0;--tb2:#16a24a}
 
@@ -248,9 +248,9 @@ html[data-theme] .home-welcome{display:inline-block;margin-top:6px}
    ═══════════════════════════════════════════════════════════════ */
 :root,html[data-theme="dark"]{
   --accent:#a8ecff;--accent2:#c9b4ff;--hot:#ff5fd2;--outline:#1d0a6b;
-  --muted:#dcd2ff;--soft:#f1ecff;}
+  --muted:#dcd2ff;--soft:#f1ecff}
 html[data-theme="light"]{
-  --accent:#4a2fd8;--accent2:#0f8fd8;--hot:#ff5fd2;--outline:#3a22b8;}
+  --accent:#4a2fd8;--accent2:#0f8fd8;--hot:#ff5fd2;--outline:#3a22b8}
 ::selection{background:#5ff3ff;color:#1d0a6b}
 :focus-visible{outline-color:#5ff3ff}
 
@@ -358,7 +358,7 @@ html[data-theme="light"] .marquee-group span{color:var(--outline);text-shadow:0 
   --sky1:#07031f;--sky2:#190c5c;--sky3:#3a28a0;
   --bg:#0f0838;--panel:#1a0e5a;
   --g-top:rgba(255,255,255,.2);--g-mid:rgba(255,255,255,.05);--g-low:rgba(150,110,255,.08);--g-end:rgba(255,255,255,.09);
-  --shadow:rgba(4,0,28,.65);--win:rgba(24,10,88,.64);}
+  --shadow:rgba(4,0,28,.65);--win:rgba(24,10,88,.64)}
 html[data-theme] .pill{background:linear-gradient(180deg,rgba(255,255,255,.34) 0,rgba(255,255,255,.08) 48%,rgba(10,0,50,.35) 50%,rgba(40,22,130,.5) 100%),rgba(20,8,74,.84)}
 html[data-theme="dark"] .bg{background:
   radial-gradient(ellipse 90% 50% at 50% -10%,rgba(255,255,255,.35),transparent 70%),

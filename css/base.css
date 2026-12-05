@@ -1,5 +1,5 @@
 /* northling — общий стиль. Гамма: чёрный → тёмно-синий → фиолетовый → лавандовый → белый */
-:root{--ease:cubic-bezier(.2,.7,.2,1);}
+:root{--ease:cubic-bezier(.2,.7,.2,1)}
 
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:100px;-webkit-text-size-adjust:100%}
@@ -357,7 +357,7 @@ html[data-theme="light"] .grad{background-image:linear-gradient(100deg,#302b42 0
   text-shadow:0 0 34px rgba(190,169,255,.12);
   transform-origin:50% 58%;
   will-change:background-position,transform;
-  animation:home-wordmark-shimmer 8s ease-in-out infinite,home-wordmark-float 5.5s ease-in-out infinite;}
+  animation:home-wordmark-shimmer 8s ease-in-out infinite,home-wordmark-float 5.5s ease-in-out infinite}
 @keyframes home-wordmark-shimmer{
   0%,100%{background-position:0% 50%;filter:drop-shadow(0 0 9px rgba(205,190,255,.08))}
   50%{background-position:100% 50%;filter:drop-shadow(0 0 22px rgba(183,165,255,.25))}
@@ -374,7 +374,7 @@ html[data-theme="light"] .grad{background-image:linear-gradient(100deg,#302b42 0
   line-height:1.28;
   text-wrap:balance;
   overflow-wrap:anywhere;
-  transition:font-size .2s ease,color .2s ease;}
+  transition:font-size .2s ease,color .2s ease}
 .home-welcome.long{font-size:clamp(1.08rem,2.8vw,1.8rem);line-height:1.34}
 .home-welcome.very-long{font-size:clamp(1rem,2.35vw,1.55rem);line-height:1.4}
 .home-reroll{
@@ -387,7 +387,7 @@ html[data-theme="light"] .grad{background-image:linear-gradient(100deg,#302b42 0
   font:500 11px/1.3 var(--mono);
   cursor:pointer;
   -webkit-tap-highlight-color:transparent;
-  transition:transform .22s var(--ease),background .22s,border-color .22s,box-shadow .22s;}
+  transition:transform .22s var(--ease),background .22s,border-color .22s,box-shadow .22s}
 
 .home-reroll:active{transform:translateY(0) scale(.97)}
 .home-reroll:focus-visible{outline:2px solid #bba7ff;outline-offset:4px}
@@ -407,7 +407,7 @@ html[data-theme="light"] .grad{background-image:linear-gradient(100deg,#302b42 0
   --line2:rgba(89,255,131,.28);
   --blob1:rgba(34,197,94,.2);
   --blob2:rgba(11,115,54,.3);
-  --blob3:rgba(69,255,125,.12);}
+  --blob3:rgba(69,255,125,.12)}
 .webdev-page .bg{background:linear-gradient(160deg,#020604,#06150b 58%,#030906)}
 .webdev-page .bg:after{
   content:"01001101 10100110 01001010 11010010 00101101 10110100 01001011 01101001 10010110 01001101 10100110 01001010 11010010 00101101 10110100 01001011 01101001";
@@ -422,7 +422,7 @@ html[data-theme="light"] .grad{background-image:linear-gradient(100deg,#302b42 0
   opacity:.38;
   transform:rotate(-9deg) scale(1.12);
   pointer-events:none;
-  mask-image:linear-gradient(90deg,transparent,#000 18%,#000 82%,transparent);}
+  mask-image:linear-gradient(90deg,transparent,#000 18%,#000 82%,transparent)}
 .webdev-page .bg i:nth-child(1){background:radial-gradient(circle,rgba(29,202,91,.26),transparent 64%)}
 .webdev-page .bg i:nth-child(2){background:radial-gradient(circle,rgba(8,124,61,.28),transparent 64%)}
 .webdev-page .bg i:nth-child(3){background:radial-gradient(circle,rgba(85,255,133,.13),transparent 64%)}
@@ -441,7 +441,7 @@ html[data-theme="light"] .grad{background-image:linear-gradient(100deg,#302b42 0
   position:relative;
   border-color:rgba(89,255,131,.24);
   background:linear-gradient(125deg,rgba(16,65,32,.55),rgba(5,23,11,.8) 62%,rgba(8,49,23,.5));
-  box-shadow:0 22px 70px rgba(0,0,0,.28),inset 0 0 36px rgba(44,255,106,.035);}
+  box-shadow:0 22px 70px rgba(0,0,0,.28),inset 0 0 36px rgba(44,255,106,.035)}
 .webdev-page .project:before{content:"";position:absolute;inset:0 0 auto;height:2px;background:linear-gradient(90deg,transparent,var(--accent),transparent);opacity:.7}
 .webdev-page .project h3{color:#d8ffe1;font-family:var(--mono);letter-spacing:-.07em}
 .webdev-page .status{border-color:rgba(114,255,145,.34);background:rgba(33,197,87,.09)}
@@ -456,7 +456,7 @@ html[data-theme="light"] .grad{background-image:linear-gradient(100deg,#302b42 0
 html[data-theme="light"] .webdev-page{--accent2:#20a653;--blue:#0a6430;
   --bg:#eff8f0;--bg2:#e2f2e6;--panel:#f7fff8;
   --line:rgba(13,102,45,.13);--line2:rgba(13,102,45,.25);
-  --blob1:rgba(34,197,94,.13);--blob2:rgba(11,115,54,.11);--blob3:rgba(69,255,125,.1);}
+  --blob1:rgba(34,197,94,.13);--blob2:rgba(11,115,54,.11);--blob3:rgba(69,255,125,.1)}
 
 html[data-theme="light"] .webdev-page .bg:after{color:rgba(8,125,53,.14)}
 html[data-theme="light"] .webdev-page .pill:before{background:rgba(250,255,251,.86)}
