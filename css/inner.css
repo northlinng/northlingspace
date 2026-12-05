@@ -38,3 +38,15 @@ html[data-theme] :is(.arts3,.photos3) .gal-head>.wrap{width:min(860px,calc(100% 
 
 /* светлая классика: крупные заголовки были белыми на белом */
 html[data-theme="light"][data-skin="classic"] :is(.oasis3 .oasis-display,.oasis3 .oasis-display span:not(.grad),.webdev3 .hero h1){color:var(--text);-webkit-text-fill-color:var(--text)}
+
+/* интерактивчик: шапка компактнее, игры без дыр между окнами */
+html[data-theme] #arcade .casino-hero h1{font-size:clamp(2.2rem,5.2vw,3.8rem);margin-block:6px 10px}
+html[data-theme] #arcade .casino-hero{width:min(1000px,calc(100% - 40px))}
+#arcade .bank .btn{padding:8px 14px;font-size:12px;min-height:0}
+@media(min-width:1001px){
+  #arcade .arc-grid{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-areas:"rou slots" "rou scratch" "crash crash";align-items:start}
+  #arcade .a-rou{grid-area:rou;align-self:stretch}
+  #arcade .a-slots{grid-area:slots;align-self:stretch}
+  #arcade .a-scratch{grid-area:scratch;align-self:stretch}
+  #arcade .a-crash{grid-area:crash;width:74%;justify-self:center}
+}
