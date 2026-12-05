@@ -50,3 +50,18 @@ html[data-theme] #arcade .casino-hero{width:min(1000px,calc(100% - 40px))}
   #arcade .a-scratch{grid-area:scratch;align-self:stretch}
   #arcade .a-crash{grid-area:crash;width:74%;justify-self:center}
 }
+
+/* место под прокрутку есть всегда: окна не съезжают вбок при переходах */
+html{scrollbar-gutter:stable}
+html[data-theme] .grain:before{display:none}
+
+/* контраст (хотфикс 3.0) */
+html[data-theme] .oasis-page .concert-grid .concert-copy p{color:#e8e5ff!important;-webkit-text-fill-color:#e8e5ff!important}
+html[data-skin][data-theme="dark"] .footer .right .btn.bug-report{color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.6);background:rgba(255,255,255,.14)}
+html[data-skin][data-theme="dark"] .webdev-page .project .status{color:#d9ffe6;background:rgba(6,50,40,.55)}
+html[data-skin][data-theme="light"] .webdev-page .project .status{color:#14663a;background:rgba(255,255,255,.7)}
+html[data-theme="light"] .arcade-page :is(.ticker,[class*="tick"]) b{color:#8a4b00}
+html[data-skin][data-theme="light"] .arcade-page h1 .acc{color:#a0207f!important;-webkit-text-fill-color:#a0207f!important}
+html[data-theme="light"] .about-page .ab-rot{color:var(--accent)}
+html[data-skin="aero"][data-theme="dark"] .oasis-page .oz-list{background:rgba(4,32,66,.78)!important}
+html[data-skin="fluent"][data-theme="dark"] .oasis-page .oz-list{background:rgba(20,22,30,.78)!important}

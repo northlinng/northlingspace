@@ -46,7 +46,7 @@ html[data-skin="aero"][data-theme="light"] .bside-card{background:linear-gradien
 html[data-skin="aero"][data-theme="light"] .oasis-page .oasis-hero .eyebrow{color:#2e72a9}
 html[data-skin="aero"][data-theme="light"] .oasis-page .bside-card{background:linear-gradient(145deg,rgba(91,173,240,.11),rgba(255,255,255,.88) 68%)}
 @media(max-width:760px){html[data-skin="aero"][data-theme="light"] nav{background:rgba(244,247,250,.97)}}
-html[data-skin="aero"] .home-wordmark{background-image:linear-gradient(112deg,#fff 0%,#f0f8ff 22%,#bae0ff 48%,#eaf6ff 74%,#fff 100%);text-shadow:0 0 34px rgba(169,216,255,.12);animation:home-wordmark-shimmer-aero 8s ease-in-out infinite,home-wordmark-float 5.5s ease-in-out infinite}
+html[data-skin="aero"] .home-wordmark{background-image:linear-gradient(112deg,#fff 0%,#f0f8ff 22%,#bae0ff 48%,#eaf6ff 74%,#fff 100%);text-shadow:0 0 34px rgba(169,216,255,.12);animation:none}
 html[data-skin="aero"] .home-welcome{color:#a7d7ff}
 html[data-skin="aero"] .home-reroll{border:1px solid rgba(165,214,255,.28);color:#b9e0ff}
 
@@ -106,7 +106,7 @@ html[data-skin="aero"][data-theme] .bg{background:
   radial-gradient(ellipse 110% 45% at 15% 115%,rgba(95,243,255,.45),transparent 65%),
   radial-gradient(ellipse 110% 45% at 85% 115%,rgba(95,255,175,.4),transparent 65%),
   linear-gradient(180deg,var(--sky1),var(--sky2) 55%,var(--sky3))}
-html[data-skin="aero"] .orb{animation:orb-pulse-aero 3s ease-in-out infinite;background:radial-gradient(circle at 50% 6%,rgba(255,255,255,.95) 0,rgba(255,255,255,.15) 46%,transparent 47%),radial-gradient(circle at 50% 100%,#5ff3ff,transparent 62%),linear-gradient(180deg,#87c9ff,#2880c8)}
+html[data-skin="aero"] .orb{animation:none;background:radial-gradient(circle at 50% 6%,rgba(255,255,255,.95) 0,rgba(255,255,255,.15) 46%,transparent 47%),radial-gradient(circle at 50% 100%,#5ff3ff,transparent 62%),linear-gradient(180deg,#87c9ff,#2880c8)}
 html[data-skin="aero"][data-theme] nav a[aria-current=page],html[data-skin="aero"][data-theme="light"] nav a[aria-current=page]{background:linear-gradient(180deg,rgba(255,255,255,.7) 0,rgba(170,215,255,.4) 49%,rgba(90,181,255,.55) 50%,rgba(95,243,255,.55) 100%)}
 html[data-skin="aero"][data-theme] .theme-toggle:hover{box-shadow:0 0 18px #5ff3ff,inset 0 -5px 8px rgba(0,61,110,.35)}
 
@@ -133,7 +133,7 @@ html[data-skin="aero"][data-theme="dark"] .bg{background:
 html[data-skin="aero"][data-theme] .grain{background:repeating-linear-gradient(0deg,rgba(0,11,20,.055) 0 1px,transparent 1px 3px)}
 html[data-skin="aero"][data-theme="light"] .grain{background:repeating-linear-gradient(0deg,rgba(50,127,190,.045) 0 1px,transparent 1px 3px)}
 html[data-skin="aero"][data-theme="light"] .grain:before{background:linear-gradient(180deg,transparent,rgba(90,181,255,.06),transparent)}
-html[data-skin="aero"] .sec>.wrap .eyebrow,html[data-skin="aero"] .hero>.wrap .eyebrow,html[data-skin="aero"] .win>.eyebrow,html[data-skin="aero"] .section-head .eyebrow{animation:gl-text-aero 7s steps(1) infinite}
+html[data-skin="aero"] .sec>.wrap .eyebrow,html[data-skin="aero"] .hero>.wrap .eyebrow,html[data-skin="aero"] .win>.eyebrow,html[data-skin="aero"] .section-head .eyebrow{animation:none}
 html[data-skin="aero"][data-theme] nav a:hover,html[data-skin="aero"] .card:hover h3,html[data-skin="aero"] .card:hover strong,html[data-skin="aero"][data-theme] .btn:hover{animation:gl-hover-aero .35s steps(2) 1}
 html[data-skin="aero"] .home-welcome.glitch{animation:gl-hover-aero .45s steps(3) 1}
 html[data-skin="aero"] .player,html[data-skin="aero"] .settings{background:linear-gradient(180deg,var(--g-top) 0,var(--g-mid) 120px,var(--g-low) 100%),var(--popbg,#144268)}
@@ -377,7 +377,7 @@ html[data-skin="fluent"][data-theme="light"] .bside-card{background:linear-gradi
 html[data-skin="fluent"][data-theme="light"] .oasis-page .oasis-hero .eyebrow{color:#3f4b98}
 html[data-skin="fluent"][data-theme="light"] .oasis-page .bside-card{background:linear-gradient(145deg,rgba(112,126,219,.11),rgba(255,255,255,.88) 68%)}
 @media(max-width:760px){html[data-skin="fluent"][data-theme="light"] nav{background:rgba(245,245,249,.97)}}
-html[data-skin="fluent"] .home-wordmark{background-image:linear-gradient(112deg,#fff 0%,#f2f4fd 22%,#c4caf5 48%,#edeffc 74%,#fff 100%);text-shadow:0 0 34px rgba(181,189,243,.12);animation:home-wordmark-shimmer-fluent 8s ease-in-out infinite,home-wordmark-float 5.5s ease-in-out infinite}
+html[data-skin="fluent"] .home-wordmark{background-image:linear-gradient(112deg,#fff 0%,#f2f4fd 22%,#c4caf5 48%,#edeffc 74%,#fff 100%);text-shadow:0 0 34px rgba(181,189,243,.12);animation:none}
 html[data-skin="fluent"] .home-welcome{color:#b3bcf3}
 html[data-skin="fluent"] .home-reroll{border:1px solid rgba(178,186,242,.28);color:#c3caf5}
 
@@ -477,7 +477,7 @@ html[data-skin="fluent"][data-theme] .bg{background:
   radial-gradient(ellipse 110% 45% at 15% 115%,rgba(95,243,255,.45),transparent 65%),
   radial-gradient(ellipse 110% 45% at 85% 115%,rgba(117,233,217,.4),transparent 65%),
   linear-gradient(180deg,var(--sky1),var(--sky2) 55%,var(--sky3))}
-html[data-skin="fluent"] .orb{animation:orb-pulse-fluent 3s ease-in-out infinite;background:radial-gradient(circle at 50% 6%,rgba(255,255,255,.95) 0,rgba(255,255,255,.15) 46%,transparent 47%),radial-gradient(circle at 50% 100%,#5ff3ff,transparent 62%),linear-gradient(180deg,#98a3ee,#3e4eb2)}
+html[data-skin="fluent"] .orb{animation:none;background:radial-gradient(circle at 50% 6%,rgba(255,255,255,.95) 0,rgba(255,255,255,.15) 46%,transparent 47%),radial-gradient(circle at 50% 100%,#5ff3ff,transparent 62%),linear-gradient(180deg,#98a3ee,#3e4eb2)}
 html[data-skin="fluent"][data-theme] nav a[aria-current=page],html[data-skin="fluent"][data-theme="light"] nav a[aria-current=page]{background:linear-gradient(180deg,rgba(255,255,255,.7) 0,rgba(170,215,255,.4) 49%,rgba(113,129,232,.55) 50%,rgba(95,243,255,.55) 100%)}
 html[data-skin="fluent"][data-theme] .theme-toggle:hover{box-shadow:0 0 18px #5ff3ff,inset 0 -5px 8px rgba(15,26,95,.35)}
 
@@ -504,7 +504,7 @@ html[data-skin="fluent"][data-theme="dark"] .bg{background:
 html[data-skin="fluent"][data-theme] .grain{background:repeating-linear-gradient(0deg,rgba(3,5,17,.055) 0 1px,transparent 1px 3px)}
 html[data-skin="fluent"][data-theme="light"] .grain{background:repeating-linear-gradient(0deg,rgba(70,83,170,.045) 0 1px,transparent 1px 3px)}
 html[data-skin="fluent"][data-theme="light"] .grain:before{background:linear-gradient(180deg,transparent,rgba(113,129,232,.06),transparent)}
-html[data-skin="fluent"] .sec>.wrap .eyebrow,html[data-skin="fluent"] .hero>.wrap .eyebrow,html[data-skin="fluent"] .win>.eyebrow,html[data-skin="fluent"] .section-head .eyebrow{animation:gl-text-fluent 7s steps(1) infinite}
+html[data-skin="fluent"] .sec>.wrap .eyebrow,html[data-skin="fluent"] .hero>.wrap .eyebrow,html[data-skin="fluent"] .win>.eyebrow,html[data-skin="fluent"] .section-head .eyebrow{animation:none}
 html[data-skin="fluent"][data-theme] nav a:hover,html[data-skin="fluent"] .card:hover h3,html[data-skin="fluent"] .card:hover strong,html[data-skin="fluent"][data-theme] .btn:hover{animation:gl-hover-fluent .35s steps(2) 1}
 html[data-skin="fluent"] .home-welcome.glitch{animation:gl-hover-fluent .45s steps(3) 1}
 html[data-skin="fluent"] .player,html[data-skin="fluent"] .settings{background:linear-gradient(180deg,var(--g-top) 0,var(--g-mid) 120px,var(--g-low) 100%),var(--popbg,#20285c)}

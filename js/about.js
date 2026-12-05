@@ -127,7 +127,7 @@
         const li = el("li", "ab-fact t" + (i % 4)); li.dataset.tilt = "6";
         const orb = el("span", "ab-orbi"); orb.append(icon(f.icon && f.icon !== "auto" ? f.icon : guessFact((f.label || "") + " " + (f.value || ""))));
         const t = el("span", "ab-ft"); t.append(el("small", "", f.label || ""), el("b", "", f.value || ""));
-        li.append(orb, t, el("i", "ab-glare")); return li;
+        li.append(orb, t); return li;
       });
       stagger(facts); fill($("abFactsList"), $("abFacts"), facts);
 
@@ -168,7 +168,7 @@
         if (has(p.date)) { const dt = el("div", "ab-proj-date"); dt.append(el("i", ""), el("span", "", "создан"), el("b", "", projDate(p.date))); body.append(dt); }
         a.append(bar, body);
         if (url) { const go = el("span", "ab-go"); go.append(icon("arrow")); a.append(go); }
-        a.append(el("i", "ab-glare")); return a;
+        return a;
       });
       stagger(projs); fill($("abProjList"), $("abProj"), projs);
 

@@ -68,7 +68,7 @@ html[data-theme="light"] .num.black{background:#34305c}
 @keyframes pickpop{from{opacity:0;transform:translateY(10px) scale(.96)}}
 
 /* появление при прокрутке (js/fx.js) */
-.reveal{opacity:0;translate:0 20px;transition:opacity .6s ease var(--rd,0ms),translate .65s cubic-bezier(.2,.8,.2,1) var(--rd,0ms)}
+.reveal{opacity:0;transition:opacity .3s ease}
 .reveal.in{opacity:1;translate:none}
 html.no-anim .reveal{opacity:1;translate:none;transition:none}
 

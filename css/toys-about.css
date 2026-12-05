@@ -17,13 +17,13 @@ html.hide-interactive-games .ix-switch,html.hide-interactive-toys .ix-switch{dis
     radial-gradient(circle at 60% 108%,rgba(255,150,230,.5),transparent 52%),
     radial-gradient(circle at 50% 50%,rgba(150,225,255,.18),transparent 70%);
   box-shadow:inset 0 0 calc(var(--s)*.12) rgba(255,255,255,.28);
-  animation:bub-rise var(--dur) linear var(--del) infinite}
+  animation:none}
 @keyframes bub-rise{0%{transform:translate3d(0,0,0) scale(.85);opacity:0}8%{opacity:var(--o)}50%{transform:translate3d(var(--sw),-62vh,0) scale(1)}92%{opacity:var(--o)}100%{transform:translate3d(calc(var(--sw)*-1),-125vh,0) scale(1.08);opacity:0}}
 /* блик-солнце в углу */
 .aero-bubbles:before{content:"";position:absolute;right:-12vmax;top:-12vmax;width:52vmax;height:52vmax;border-radius:50%;mix-blend-mode:screen;opacity:.7;
   background:radial-gradient(circle,rgba(255,255,255,.7) 0,rgba(210,245,255,.32) 14%,rgba(255,170,235,.14) 34%,transparent 62%),
     conic-gradient(from 0deg,transparent 0 6%,rgba(255,255,255,.16) 8%,transparent 11% 31%,rgba(190,235,255,.14) 34%,transparent 37% 56%,rgba(255,190,240,.14) 59%,transparent 62% 81%,rgba(255,255,255,.12) 84%,transparent 87%);
-  animation:sun-spin 90s linear infinite,sun-breathe 9s ease-in-out infinite alternate}
+  animation:none}
 @keyframes sun-spin{to{transform:rotate(360deg)}}
 @keyframes sun-breathe{from{opacity:.5}to{opacity:.82}}
 html[data-theme="light"] .aero-bubbles:before{mix-blend-mode:normal;opacity:.55}
@@ -45,7 +45,7 @@ html.no-anim #aeroBar{display:none}
 @keyframes spark{0%{opacity:1;transform:translate(0,0) scale(.3) rotate(0)}30%{opacity:1;transform:translate(calc(var(--dx)*.3),calc(var(--dy)*.3)) scale(1) rotate(40deg)}100%{opacity:0;transform:translate(var(--dx),var(--dy)) scale(.4) rotate(120deg)}}
 
 /* страницы «въезжают» при загрузке и при переходе */
-@keyframes page-in{from{opacity:0;translate:0 18px}}
+@keyframes page-in{from{opacity:0}}
 html.no-anim main{animation:none}
 @media(prefers-reduced-motion:reduce){main{animation:none}}
 
@@ -65,7 +65,7 @@ html.no-anim .card:hover,html.no-anim .btn:hover,html.no-anim nav a:hover{transf
 /* ═══ 3. ИНТЕРАКТИВЧИК: ДВЕ ЧАСТИ ═══ */
 .ix-switch{display:flex;gap:6px;justify-content:center;width:fit-content;max-width:calc(100% - 28px);margin:26px auto 4px;padding:6px;border-radius:999px;position:relative;z-index:2;
   border:1px solid rgba(255,255,255,.75);box-shadow:0 10px 30px var(--shadow),inset 0 1px 0 rgba(255,255,255,.85);
-  background:linear-gradient(180deg,rgba(255,255,255,.42),rgba(255,255,255,.1) 50%,rgba(70,40,170,.25) 51%,rgba(255,255,255,.14));-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+  background:linear-gradient(180deg,rgba(255,255,255,.42),rgba(255,255,255,.1) 50%,rgba(70,40,170,.25) 51%,rgba(255,255,255,.14));}
 .ix-tab{display:inline-flex;align-items:center;gap:9px;height:44px;padding:0 24px;border-radius:999px;border:1px solid rgba(255,255,255,.4);cursor:pointer;color:#fff;font:800 15px var(--body);text-shadow:0 1px 2px rgba(20,0,80,.7);
   background:linear-gradient(180deg,rgba(255,255,255,.3),rgba(255,255,255,.06) 50%,rgba(255,255,255,.02) 51%,rgba(255,255,255,.14));transition:box-shadow .25s,background .25s,transform .2s var(--ease),border-color .25s}
 .ix-tab:hover{border-color:#fff;box-shadow:0 0 14px rgba(220,190,255,.9)}
@@ -96,7 +96,7 @@ html[data-theme="light"] .toy-title .acc{background:linear-gradient(180deg,#8a5c
     radial-gradient(circle closest-side at 50% 50%,transparent 62%,rgba(255,255,255,.34) 66%,transparent 68%) 62% 62%/180px 180px no-repeat,
     radial-gradient(circle closest-side at 50% 50%,transparent 62%,rgba(255,255,255,.3) 66%,transparent 68%) 90% 72%/70px 70px no-repeat,
     linear-gradient(180deg,#2a1a8a 0,#5e37d4 38%,#a57cf5 68%,#ffa8e8 100%)}
-.xdesk:before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:conic-gradient(from 200deg at 78% 18%,transparent 0 5%,rgba(255,255,255,.14) 7%,transparent 10% 24%,rgba(255,255,255,.1) 27%,transparent 30% 48%,rgba(255,255,255,.12) 51%,transparent 54%);animation:sun-breathe 8s ease-in-out infinite alternate}
+.xdesk:before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:conic-gradient(from 200deg at 78% 18%,transparent 0 5%,rgba(255,255,255,.14) 7%,transparent 10% 24%,rgba(255,255,255,.1) 27%,transparent 30% 48%,rgba(255,255,255,.12) 51%,transparent 54%);animation:none}
 html.no-anim .xdesk:before,html.lite .xdesk:before{animation:none}
 .desk-icons{position:absolute;left:8px;top:8px;bottom:52px;display:flex;flex-direction:column;flex-wrap:wrap;align-content:flex-start;gap:4px 2px;z-index:1}
 .dk-ico{width:100px;display:flex;flex-direction:column;align-items:center;gap:5px;padding:8px 4px 6px;border:1px solid transparent;border-radius:8px;background:none;color:#fff;font:800 12.5px/1.2 var(--body);text-shadow:0 1px 3px rgba(10,0,60,.9),0 0 8px rgba(10,0,60,.7);cursor:pointer;text-align:center;transition:background .2s,border-color .2s,transform .2s var(--ease)}
@@ -111,7 +111,7 @@ html.no-anim .xdesk:before,html.lite .xdesk:before{animation:none}
 
 /* таскбар рабочего стола */
 .desk-bar{position:absolute;left:0;right:0;bottom:0;height:44px;z-index:3;display:flex;align-items:center;gap:8px;padding:0 10px 0 6px;color:#fff;border-top:1px solid rgba(255,255,255,.7);
-  background:linear-gradient(180deg,rgba(255,255,255,.4) 0,rgba(255,255,255,.1) 48%,rgba(20,0,70,.3) 50%,rgba(70,40,170,.5) 100%),rgba(58,30,150,.72);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);box-shadow:inset 0 1px 0 rgba(255,255,255,.7)}
+  background:linear-gradient(180deg,rgba(255,255,255,.4) 0,rgba(255,255,255,.1) 48%,rgba(20,0,70,.3) 50%,rgba(70,40,170,.5) 100%),rgba(58,30,150,.72);box-shadow:inset 0 1px 0 rgba(255,255,255,.7)}
 .desk-start{flex:none;width:36px;height:36px;border-radius:50%;border:1px solid rgba(255,255,255,.9);display:grid;place-items:center;
   background:radial-gradient(circle at 50% 6%,rgba(255,255,255,.95) 0,rgba(255,255,255,.15) 46%,transparent 47%),radial-gradient(circle at 50% 100%,#ff9fe5,transparent 60%),linear-gradient(180deg,#9b78ff,#4d28c8);box-shadow:0 0 12px rgba(190,150,255,.9),inset 0 -5px 8px rgba(40,10,130,.45)}
 .desk-start i{width:14px;height:14px;background:#fff;clip-path:polygon(50% 0,61% 39%,100% 50%,61% 61%,50% 100%,39% 61%,0 50%,39% 39%);filter:drop-shadow(0 0 3px #5ff3ff)}
@@ -126,7 +126,7 @@ html.no-anim .xdesk:before,html.lite .xdesk:before{animation:none}
 
 /* окна */
 .xw{position:absolute;display:flex;flex-direction:column;width:max-content;min-width:230px;max-width:calc(100% - 12px);max-height:100%;padding:0 7px 7px;border-radius:10px 10px 7px 7px;border:1px solid rgba(255,255,255,.9);color:#1d1440;text-shadow:none;
-  background:linear-gradient(180deg,rgba(255,255,255,.72) 0,rgba(205,188,255,.6) 36px,rgba(150,120,240,.62) 100%);-webkit-backdrop-filter:blur(10px) saturate(1.4);backdrop-filter:blur(10px) saturate(1.4);
+  background:linear-gradient(180deg,rgba(255,255,255,.72) 0,rgba(205,188,255,.6) 36px,rgba(150,120,240,.62) 100%);
   box-shadow:0 8px 24px rgba(10,0,60,.4),inset 0 0 0 1px rgba(255,255,255,.4);transition:box-shadow .2s,opacity .2s}
 .xw.front{box-shadow:0 16px 46px rgba(10,0,60,.6),0 0 0 3px rgba(255,255,255,.2),0 0 26px rgba(190,150,255,.45),inset 0 0 0 1px rgba(255,255,255,.5)}
 .xw:not(.front){opacity:.93}
@@ -260,11 +260,11 @@ html.no-anim .xdesk:before,html.lite .xdesk:before{animation:none}
 /* ═══ 4. «ОБО МНЕ» — ПОЛНЫЙ РЕДИЗАЙН ═══ */
 .about-page main{display:block;width:min(1180px,calc(100% - 40px));margin:30px auto 24px;position:relative}
 .ab-fx{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden}
-.ab-orb{position:absolute;border-radius:50%;filter:blur(8px);will-change:translate}
-.ab-orb.o1{width:58vmax;height:58vmax;left:-24vmax;top:6vh;background:radial-gradient(circle,rgba(255,130,225,.34),transparent 64%);animation:ab-float 22s ease-in-out infinite alternate}
-.ab-orb.o2{width:50vmax;height:50vmax;right:-22vmax;top:38vh;background:radial-gradient(circle,rgba(110,220,255,.3),transparent 64%);animation:ab-float 27s ease-in-out infinite alternate-reverse}
-.ab-orb.o3{width:44vmax;height:44vmax;left:26vw;bottom:-28vmax;background:radial-gradient(circle,rgba(170,140,255,.4),transparent 64%);animation:ab-float 31s ease-in-out infinite alternate}
-.ab-beam{position:absolute;left:-12%;top:-8%;width:124%;height:56%;transform:rotate(-8deg);background:linear-gradient(100deg,transparent 30%,rgba(255,255,255,.12) 45%,rgba(255,255,255,.04) 52%,transparent 62%);animation:ab-beam 16s ease-in-out infinite alternate}
+.ab-orb{position:absolute;border-radius:50%;will-change:translate}
+.ab-orb.o1{width:58vmax;height:58vmax;left:-24vmax;top:6vh;background:radial-gradient(circle,rgba(255,130,225,.34),transparent 64%);animation:none}
+.ab-orb.o2{width:50vmax;height:50vmax;right:-22vmax;top:38vh;background:radial-gradient(circle,rgba(110,220,255,.3),transparent 64%);animation:none}
+.ab-orb.o3{width:44vmax;height:44vmax;left:26vw;bottom:-28vmax;background:radial-gradient(circle,rgba(170,140,255,.4),transparent 64%);animation:none}
+.ab-beam{position:absolute;left:-12%;top:-8%;width:124%;height:56%;transform:rotate(-8deg);background:linear-gradient(100deg,transparent 30%,rgba(255,255,255,.12) 45%,rgba(255,255,255,.04) 52%,transparent 62%);animation:none}
 @keyframes ab-float{to{transform:translate3d(6vmax,-5vmax,0) scale(1.1)}}
 @keyframes ab-beam{to{transform:rotate(-8deg) translateX(9%)}}
 html.lite .ab-orb,html.lite .ab-beam,html.no-anim .ab-orb,html.no-anim .ab-beam{animation:none}
@@ -278,7 +278,7 @@ html[data-theme="light"] .ab-beam{opacity:.7}
 .ab-avatar{position:relative;margin:0;display:grid;justify-items:center;gap:16px;transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .35s var(--ease)}
 .ab-avatar.tilting{transition:transform .08s linear}
 .ab-halo{position:absolute;left:50%;top:42%;width:116%;aspect-ratio:1;translate:-50% -50%;border-radius:50%;z-index:-1;opacity:.75;filter:blur(26px);
-  background:conic-gradient(#ff9fe5,#9fe9ff,#b9a6ff,#ffffff,#ff9fe5);animation:halo-spin 14s linear infinite}
+  background:conic-gradient(#ff9fe5,#9fe9ff,#b9a6ff,#ffffff,#ff9fe5);animation:none}
 @keyframes halo-spin{to{transform:rotate(360deg)}}
 html.lite .ab-halo{filter:blur(14px);animation:none}html.no-anim .ab-halo{animation:none}
 .ab-photo{position:relative;width:100%;max-width:320px;aspect-ratio:4/5;border-radius:34px;overflow:hidden;border:3px solid rgba(255,255,255,.95);
@@ -329,7 +329,7 @@ html[data-theme="light"] .ab-hero h1{background:linear-gradient(180deg,#6a3fe0 0
 .ab-body{display:grid;grid-template-columns:190px minmax(0,1fr);gap:30px;margin-top:38px;align-items:start}
 .ab-body.no-rail{grid-template-columns:minmax(0,1fr)}
 .ab-rail{position:sticky;top:18px;display:grid;gap:5px;padding:12px;border-radius:20px;border:1px solid var(--line2);
-  background:linear-gradient(180deg,var(--g-top) 0,var(--g-mid) 50%,var(--g-low) 100%),var(--win);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);box-shadow:0 12px 34px var(--shadow),inset 0 1px 0 rgba(255,255,255,.8)}
+  background:linear-gradient(180deg,var(--g-top) 0,var(--g-mid) 50%,var(--g-low) 100%),var(--win);box-shadow:0 12px 34px var(--shadow),inset 0 1px 0 rgba(255,255,255,.8)}
 .ab-rail[hidden]{display:none}
 .ab-rail a{display:flex;align-items:center;gap:10px;padding:9px 12px;border-radius:12px;border:1px solid transparent;text-decoration:none;font:800 13.5px var(--body);color:var(--text);transition:background .25s,border-color .25s,transform .2s var(--ease)}
 .ab-rail a i{font:800 10.5px var(--display);font-style:normal;padding:3px 7px;border-radius:99px;color:#fff;background:linear-gradient(180deg,#b9a6ff,#6a3fe0);border:1px solid rgba(255,255,255,.8)}
@@ -341,7 +341,7 @@ html[data-theme="light"] .ab-hero h1{background:linear-gradient(180deg,#6a3fe0 0
 
 /* панели разделов */
 .ab-pane{position:relative;margin:0 0 34px;padding:clamp(20px,3vw,36px);border-radius:28px;border:1px solid var(--line2);overflow:hidden;
-  background:linear-gradient(180deg,var(--g-top) 0,var(--g-mid) 90px,var(--g-low) 100%),var(--win);-webkit-backdrop-filter:blur(16px) saturate(1.5);backdrop-filter:blur(16px) saturate(1.5);
+  background:linear-gradient(180deg,var(--g-top) 0,var(--g-mid) 90px,var(--g-low) 100%),var(--win);
   box-shadow:0 18px 50px var(--shadow),inset 0 1px 0 rgba(255,255,255,.85),inset 0 0 0 1px rgba(255,255,255,.2)}
 .ab-pane[hidden]{display:none}
 .ab-pane:before{content:"";position:absolute;left:0;right:0;top:0;height:120px;pointer-events:none;background:linear-gradient(180deg,rgba(255,255,255,.26),transparent);border-radius:28px 28px 100% 100%/28px 28px 40px 40px}

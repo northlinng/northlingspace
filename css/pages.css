@@ -280,13 +280,13 @@ html[data-skin] .contact-github .ico{color:#fff;border-color:rgba(255,255,255,.8
 .oasis-page .concert-grid .concert-copy h3{margin:3px 0;font-size:17px;color:#fff}
 .oasis-page .concert-grid .concert-copy p{margin:0;max-height:0;overflow:hidden;font-size:13px;line-height:1.45;color:#e8e5ff;transition:max-height .35s}
 .oasis-page .concert-grid .concert-card:first-child p,.oasis-page .concert-grid .concert-card:hover p{max-height:8em}
-.oasis-page .concert-grid .concert-kicker{color:#ffd1dc}
+.oasis-page .concert-grid .concert-kicker{color:var(--tb1)}
 .oasis-page #oasisAlbums{display:grid;grid-template-columns:minmax(220px,1fr) 2fr;gap:16px;align-items:start}
 .oasis-page .oz-list{display:flex;flex-direction:column;gap:4px;padding:8px;border:1px solid var(--line2);border-radius:14px;background:var(--panel)}
 .oasis-page .oz-list button{display:flex;gap:12px;align-items:center;padding:11px 12px;border:0;border-radius:9px;background:none;color:var(--text);font:700 14px var(--body);text-align:left;cursor:pointer}
 .oasis-page .oz-list button span{font:600 12px var(--mono);opacity:.7}
 .oasis-page .oz-list button:hover{background:rgba(255,255,255,.1)}
-.oasis-page .oz-list button[aria-pressed="true"]{background:linear-gradient(180deg,#e8788a,#b92642);color:#fff;box-shadow:inset 0 1px 0 rgba(255,255,255,.6)}
+.oasis-page .oz-list button[aria-pressed="true"]{background:linear-gradient(180deg,var(--tb1),var(--tb2));color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.55);box-shadow:inset 0 1px 0 rgba(255,255,255,.6)}
 .oasis-page #oasisAlbums .album-card{margin:0;padding:24px;border-radius:14px;opacity:1;translate:none}
 .oasis-page #oasisAlbums .album-card[hidden]{display:none}
 .oasis-page #oasisAlbums .album-card h3{font:700 clamp(1.1rem,2vw,1.5rem)/1.3 Unbounded,var(--body)}

@@ -17,10 +17,10 @@
 
 /* ═══ 5. ФОНОВЫЕ СВЕЧЕНИЯ ═══ */
 .amb{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden}
-.amb i{position:absolute;border-radius:50%;filter:blur(8px);will-change:translate}
-.amb i:nth-child(1){width:58vmax;height:58vmax;left:-26vmax;top:4vh;background:radial-gradient(circle,var(--amb1),transparent 64%);animation:ab-float 24s ease-in-out infinite alternate}
-.amb i:nth-child(2){width:50vmax;height:50vmax;right:-24vmax;top:34vh;background:radial-gradient(circle,var(--amb2),transparent 64%);animation:ab-float 29s ease-in-out infinite alternate-reverse}
-.amb i:nth-child(3){width:46vmax;height:46vmax;left:24vw;bottom:-30vmax;background:radial-gradient(circle,var(--amb3),transparent 64%);animation:ab-float 33s ease-in-out infinite alternate}
+.amb i{position:absolute;border-radius:50%;pointer-events:none}
+.amb i:nth-child(1){width:58vmax;height:58vmax;left:-26vmax;top:4vh;background:radial-gradient(circle,var(--amb1),transparent 64%);animation:none}
+.amb i:nth-child(2){width:50vmax;height:50vmax;right:-24vmax;top:34vh;background:radial-gradient(circle,var(--amb2),transparent 64%);animation:none}
+.amb i:nth-child(3){width:46vmax;height:46vmax;left:24vw;bottom:-30vmax;background:radial-gradient(circle,var(--amb3),transparent 64%);animation:none}
 .about-page .amb,.anime-page .amb,html.no-anim .amb i{animation:none}
 .about-page .amb,.anime-page .amb{display:none}
 html.lite .amb i{animation:none;filter:none}

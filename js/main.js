@@ -125,30 +125,6 @@ NL.onPage(()=>{
     NL.onCleanup(()=>ao.disconnect());
   }
 
-  /* ——— подсветка карточек за курсором ——— */
-  if(fine){
-    $$('.card').forEach(c=>{let raf=0,ev;c.addEventListener('pointermove',e=>{
-      ev=e;if(raf)return;
-      raf=requestAnimationFrame(()=>{raf=0;const r=c.getBoundingClientRect();
-        c.style.setProperty('--mx',(ev.clientX-r.left)+'px');
-        c.style.setProperty('--my',(ev.clientY-r.top)+'px')});
-    })});
-  }
-
-  /* ——— лёгкий 3D-наклон главной картинки ——— */
-  const frame=$('.frame');
-  if(frame&&fine&&!reduce){
-    const box=frame.parentElement;
-    let tr=0,te;
-    box.addEventListener('pointermove',e=>{
-      te=e;if(tr)return;
-      tr=requestAnimationFrame(()=>{tr=0;const r=box.getBoundingClientRect();
-        const x=(te.clientX-r.left)/r.width-.5,y=(te.clientY-r.top)/r.height-.5;
-        frame.style.transform=`perspective(900px) rotateY(${x*9}deg) rotateX(${-y*9}deg)`});
-    });
-    box.addEventListener('pointerleave',()=>{cancelAnimationFrame(tr);tr=0;frame.style.transform=''});
-  }
-
   /* ——— копирование (Discord) ——— */
   $$('[data-copy]').forEach(b=>b.addEventListener('click',async()=>{
     const v=b.dataset.copy;
