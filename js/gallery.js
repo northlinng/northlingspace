@@ -1,9 +1,7 @@
 /* Запускается при загрузке страницы и при каждом бесшовном переходе (см. js/core.js) */
 NL.onPage(() => {
   "use strict";
-  const esc = (value) => String(value ?? "").replace(/[&<>"']/g, ch => ({
-    "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"
-  }[ch]));
+  const esc = window.NL.esc;
   // Ссылки в описаниях делаем кликабельными (текст сначала экранируется).
   const linkify = (value) => esc(value).replace(/https?:\/\/[^\s<]+?(?=[.,!?)]*(\s|$))/g, url => `<a href="${url}" target="_blank" rel="noopener">${url}</a>`);
 

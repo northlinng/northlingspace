@@ -8,9 +8,7 @@ NL.onPage(() => {
   const highlightsTarget = document.getElementById("oasisHighlights");
   const songsTarget = document.getElementById("oasisSongs");
   if (!target && !liveTarget && !bsideTarget && !deepTarget && !highlightsTarget && !songsTarget) return;
-  const esc = (value) => String(value ?? "").replace(/[&<>"']/g, ch => ({
-    "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;"
-  }[ch]));
+  const esc = window.NL.esc;
   const reveal = node => node.querySelectorAll(".rv").forEach(el => el.classList.add("in"));
   fetch("data/oasis.json", { cache: "no-cache" })
     .then(response => {

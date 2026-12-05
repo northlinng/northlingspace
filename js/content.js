@@ -15,7 +15,7 @@
 (() => {
   "use strict";
   const NL = window.NL;
-  const escapeHtml = (value) => String(value).replace(/[&<>"']/g, ch => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch]));
+  const escapeHtml = window.NL.esc;
   const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)").matches;
   const marqueeNodes = [];                        // бегущие строки текущей страницы
   let firstRequest = window.__nlSite || null;     // запрос, начатый в <head>

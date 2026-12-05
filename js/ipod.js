@@ -42,13 +42,9 @@
     const style = kind === "fill" ? 'fill="currentColor" stroke="none"' : 'fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"';
     return `<svg class="pi" viewBox="0 0 24 24" aria-hidden="true" ${style}><path d="${path}"/></svg>`;
   };
-  const VERSION = "2.3";
+  const VERSION = "3.0";
   const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; };
   const fmt = (s) => { if (!isFinite(s) || s < 0) s = 0; return Math.floor(s / 60) + ":" + String(Math.floor(s % 60)).padStart(2, "0"); };
-  const plural = (n, one, few, many) => {
-    const a = n % 10, b = n % 100;
-    return n + " " + (a === 1 && b !== 11 ? one : (a >= 2 && a <= 4 && (b < 10 || b >= 20)) ? few : many);
-  };
   const ROW_H = 24;                                   // высота строки меню на экране (px), должна совпадать с css (.irow)
   const STEP_DEG = 26;                                // сколько градусов поворота колеса = одна строка
 

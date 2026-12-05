@@ -18,6 +18,7 @@ window.NL = (() => {
   let controller = null;
 
   return {
+    esc: (value) => String(value ?? "").replace(/[&<>"']/g, ch => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[ch])),  // текст -> безопасный HTML
     site: null,                                   // сюда кладётся data/site.json
     onPage(fn) { pageInits.push(fn); },           // зарегистрировать код страницы
     onCleanup(fn) { cleanups.push(fn); },         // что сделать при уходе со страницы

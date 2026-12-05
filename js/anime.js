@@ -167,7 +167,7 @@ NL.onPage(() => {
   const saveMine = () => { try { localStorage.setItem(KEY, JSON.stringify(mine)); } catch (_) {} };
   const gCard = $("#gCard"), gAll = $("#gAll"), gTags = $("#gTags"), gWant = $("#gWant"), gSeen = $("#gSeen"), wantList = $("#gWantList");
   let list = [], tag = "", cur = null, ALL = "все";
-  const esc = (t) => String(t).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const esc = window.NL.esc;
   const filtered = () => list.filter((a) => tag === ALL || a.tags.includes(tag));
   const paintAll = () => {
     const f = filtered(); $("#allN").textContent = "(" + f.length + ")";

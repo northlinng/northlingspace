@@ -17,7 +17,7 @@ NL.onPage(() => {
   const num = (k, d) => { const v = parseFloat(C[k]); return Number.isFinite(v) ? v : d; };
   const list = (k) => Array.isArray(C[k]) ? C[k] : [];
   const T = (k, v = {}) => String(C[k] ?? "").replace(/\{(\w+)\}/g, (m, n) => (n in v ? v[n] : m));
-  const esc = (t) => String(t).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const esc = window.NL.esc;
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
   const signal = NL.signal;

@@ -23,7 +23,7 @@
 t*8*[1,1.25,1.5,1.875][t>>11&3]&128`;
   const AHEAD = 0.35, AHEAD_HIDDEN = 1.6, CHUNK = 0.12, WATCHDOG = 3500;
 
-  const esc = (t) => String(t).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const esc = window.NL.esc;
   const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
   const fmtTime = (sec) => { sec = Math.max(0, Math.floor(sec)); return Math.floor(sec / 60) + ":" + String(sec % 60).padStart(2, "0"); };
   const uid = () => "u" + Date.now().toString(36) + Math.random().toString(36).slice(2, 5);

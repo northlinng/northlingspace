@@ -19,7 +19,7 @@ NL.onPage(() => {
   const out = $("#termOut"), form = $("#termForm"), input = $("#termInput"), screen = $("#termScreen");
   const startedAt = Date.now();
   const hist2 = []; let hpos = 0;
-  const esc = (t) => String(t).replace(/[&<>]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;" }[c]));
+  const esc = window.NL.esc;
   const print = (text = "", cls = "") => { const d = document.createElement("div"); d.className = "tl " + cls; d.innerHTML = text === "" ? "&nbsp;" : text; out.append(d); screen.scrollTop = screen.scrollHeight; return d; };
   const lib = () => (NL.player && NL.player.library) || [];
   const PAGES = { home: "index.html", main: "index.html", arts: "arts.html", photos: "photos.html", oasis: "oasis.html", webdev: "webdev.html", interactive: "interactive.html", anime: "anime.html" };
